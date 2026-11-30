@@ -1,3 +1,4 @@
+import { ProofAndTrust } from './ProofAndTrust';
 const origin = 'https://growwstack.in';
 
 const questions = [
@@ -31,6 +32,7 @@ export function OrganicPartnership() {
       </div>
       <p><a href="#apply">Discuss a revenue-share search partnership →</a></p>
     </section>
+    <ProofAndTrust id="partnership-proof" />
     <section className="gs-minimal__section" id="organic-growth-questions" aria-labelledby="organic-questions-title">
       <h2 id="organic-questions-title">Before you choose a no-upfront SEO partner</h2>
       {questions.map(item => <article key={item.question}><h3>{item.question}</h3><p style={{maxWidth: 'none'}}>{item.answer}</p></article>)}

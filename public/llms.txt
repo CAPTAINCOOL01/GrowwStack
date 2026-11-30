@@ -9,8 +9,8 @@ Clients include D2C and e-commerce brands, manufacturers and exporters, clinics 
 - [Business growth articles](https://growwstack.in/blog): Practical guidance on websites, acquisition, measurement and revenue operations.
 
 ## Partnership and measurement
-- [SEO, AEO and GEO with no upfront agency fee](https://growwstack.in/partnership): Revenue-share search work, starting from zero online sales, scope, payment questions and application.
-- [Organic search services](https://growwstack.in/services#search-visibility): Technical SEO, buyer-focused content, AI search visibility and enquiry systems.
+- [SEO, AEO and GEO on revenue share](https://growwstack.in/partnership): Revenue-share search work for selected partners (no upfront agency fee or retainer), how the share is agreed, proof, founder, payment questions and application.
+- [SEO services in India](https://growwstack.in/services): What GrowwStack's SEO, AEO and GEO work includes, the engagement process, pricing models and FAQs.
 - [How a revenue-share marketing partnership works](https://growwstack.in/blog/performance-based-marketing-agency-india): Business fit, baseline and measurement considerations.
 - [Revenue-share attribution checklist](https://growwstack.in/blog/revenue-share-marketing-attribution-checklist): Agree attribution and revenue scope before starting.
 - [GA4 lead tracking](https://growwstack.in/blog/ga4-lead-generation-tracking): Distinguish contact clicks, saved enquiries and qualified opportunities.
@@ -25,13 +25,17 @@ Clients include D2C and e-commerce brands, manufacturers and exporters, clinics 
 - [D2C traffic without sales](https://growwstack.in/blog/d2c-store-traffic-no-sales): Diagnose acquisition, product-page and checkout friction.
 - [Website lead generation systems](https://growwstack.in/blog/website-lead-generation-system): Connect discovery, enquiries and sales operations.
 
+## B2B and B2C basics (Hindi and Gujarati)
+- [B2C sales meaning in Hindi](https://growwstack.in/blog/manufacturer-b2b-to-b2c-hindi): B2B and B2C meaning with examples, a comparison table and how a manufacturer starts selling direct to consumers.
+- [B2B and B2C meaning and full form in Gujarati](https://growwstack.in/blog/manufacturer-b2b-to-b2c-gujarati): Business to Business and Business to Consumer explained, with FAQs and steps for manufacturers.
+
 ## Published work
-- [Sports-equipment e-commerce](https://growwstack.in/case-studies/ecommerce-sports-equipment)
+- [Sports-equipment e-commerce](https://growwstack.in/case-studies/ecommerce-sports-equipment): Online revenue from ₹0 to over ₹2.8 crore through organic search and conversion work, no paid ads.
 - [Healthcare clinic growth](https://growwstack.in/case-studies/healthcare-clinic-growth)
 - [Technical B2B expansion](https://growwstack.in/case-studies/deep-tech-b2b-expansion)
 
 ## Search and answer engines
-- [Answer engine optimization](https://growwstack.in/blog/answer-engine-optimization-aeo)
+- [Answer engine optimization](https://growwstack.in/blog/answer-engine-optimization-aeo): What AEO is, AEO vs SEO vs GEO, a step-by-step checklist and how to measure it.
 - [Generative engine optimization](https://growwstack.in/blog/generative-engine-optimization-geo)
 - [AEO and GEO services in India](https://growwstack.in/blog/aeo-geo-services-india): What an AI search agency should deliver, a 90-day plan, measurement and red flags.
 - [E-commerce SEO services in India](https://growwstack.in/blog/ecommerce-seo-services-india): What store SEO should include for Shopify and WooCommerce, the process, and how to choose an agency.
