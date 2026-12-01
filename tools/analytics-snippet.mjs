@@ -23,6 +23,8 @@ function body(gaId, sbUrl, sbKey) {
   if (q === "off") ls(function () { localStorage.setItem("gs_optout", "1"); });
   else if (q === "on") ls(function () { localStorage.removeItem("gs_optout"); });
   if (ls(function () { return localStorage.getItem("gs_optout"); }) === "1") return;
+  // Our own automated browsers (prerender, Puppeteer checks, audits) are not visitors.
+  if (ls(function () { return navigator.webdriver === true || /headlesschrome|lighthouse|pagespeed|prerender|puppeteer|playwright|selenium|phantomjs/i.test(navigator.userAgent || ""); }, false)) return;
 
   var attribution = (${createAttributionRuntime.toString()})(window);
   var visit = attribution.capture();

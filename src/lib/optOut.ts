@@ -23,8 +23,21 @@ export function syncOptOutFromUrl(): void {
 
 export function isOptedOut(): boolean {
   if (typeof window === "undefined") return false;
+  if (isAutomatedBrowser()) return true;
   try {
     return localStorage.getItem(OPT_OUT_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+/** Our own automated browsers (prerender, Puppeteer checks, audits) are not visitors. */
+function isAutomatedBrowser(): boolean {
+  try {
+    return (
+      navigator.webdriver === true ||
+      /headlesschrome|lighthouse|pagespeed|prerender|puppeteer|playwright|selenium|phantomjs/i.test(navigator.userAgent || "")
+    );
   } catch {
     return false;
   }
