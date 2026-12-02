@@ -2,7 +2,7 @@
   "slug": "why-your-website-gets-no-traffic",
   "category": "Traffic",
   "publishedAt": "2026-08-31",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-02",
   "readingTime": "10 min read",
   "metaTitle": "How to Increase Website Traffic: Why You Get None and Fixes",
   "metaDescription": "Why a business website gets no traffic and how to increase it: check indexing, fix speed, target real searches, answer questions and earn links, in order.",
@@ -134,6 +134,18 @@
     {
       "q": "How do I check how many visitors my website gets from Google?",
       "a": "Use the Performance report in Google Search Console: it shows clicks, impressions and average position by search query and by page. Analytics tools that need cookie consent may under-count visitors."
+    },
+    {
+      "q": "Why do low-volume keywords sometimes get no traffic at all?",
+      "a": "Because the volume figure is an estimate, often rounded up and shared with close variants, so a term shown as \"10 a month\" may get fewer real searches. Even when you rank, an AI answer, a map pack or other results can satisfy the searcher before they click. Judge a page by its impressions and clicks in Search Console, and target a group of related questions rather than one small keyword."
+    },
+    {
+      "q": "My Google Business Profile does well, but our website gets almost no traffic. What should we do?",
+      "a": "Map searches are answered inside the profile, so calls and direction requests rarely become website visits. To win clicks from normal results, give each main service its own page that answers the questions customers ask, make sure Google has indexed those pages, and link the website from the profile. Our [Google Business Profile guide for clinics](/blog/google-business-profile-clinic-india) covers the profile side."
+    },
+    {
+      "q": "Our e-commerce site ranks in Google but gets no AI traffic. What should change?",
+      "a": "AI assistants quote pages that answer a specific question in plain text they can read. Check that robots.txt allows the search crawlers of ChatGPT (OAI-SearchBot) and Perplexity (PerplexityBot) and that your pages are in Bing; put sizes, materials, care and delivery facts in text, not only in images; and add buying-guide answers to category pages. See our [e-commerce SEO services guide](/blog/ecommerce-seo-services-india), the [GEO guide](/blog/generative-engine-optimization-geo) and [what AEO and GEO services should include](/blog/aeo-geo-services-india)."
     }
   ],
   "takeaway": "A site with no traffic is not a mystery. It is usually unindexed, too slow, too small or answering nothing. Fix it in that order, then add pages for what buyers search and earn links, and traffic follows.",
@@ -159,6 +171,14 @@
     {
       "title": "Bing Webmaster Guidelines",
       "url": "https://www.bing.com/webmasters/help/webmasters-guidelines-30fba23a"
+    },
+    {
+      "title": "OpenAI: Overview of OpenAI crawlers",
+      "url": "https://platform.openai.com/docs/bots"
+    },
+    {
+      "title": "Perplexity: Perplexity crawlers",
+      "url": "https://docs.perplexity.ai/guides/bots"
     }
   ]
 }
