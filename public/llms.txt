@@ -10,7 +10,7 @@ Clients include D2C and e-commerce brands, manufacturers and exporters, clinics 
 
 ## Partnership and measurement
 - [SEO, AEO and GEO on revenue share](https://growwstack.in/partnership): Revenue-share search work for selected partners (no upfront agency fee or retainer), how the share is agreed, proof, founder, payment questions and application.
-- [SEO services in India](https://growwstack.in/services): What GrowwStack's SEO, AEO and GEO work includes, the engagement process, pricing models and FAQs.
+- [SEO services in India](https://growwstack.in/services): What GrowwStack's SEO, AEO and GEO work includes, the engagement process, pricing models, proof and FAQs.
 - [How a revenue-share marketing partnership works](https://growwstack.in/blog/performance-based-marketing-agency-india): Business fit, baseline and measurement considerations.
 - [Revenue-share attribution checklist](https://growwstack.in/blog/revenue-share-marketing-attribution-checklist): Agree attribution and revenue scope before starting.
 - [GA4 lead tracking](https://growwstack.in/blog/ga4-lead-generation-tracking): Distinguish contact clicks, saved enquiries and qualified opportunities.
@@ -35,7 +35,7 @@ Clients include D2C and e-commerce brands, manufacturers and exporters, clinics 
 - [Technical B2B expansion](https://growwstack.in/case-studies/deep-tech-b2b-expansion)
 
 ## Search and answer engines
-- [Answer engine optimization](https://growwstack.in/blog/answer-engine-optimization-aeo): What AEO is, AEO vs SEO vs GEO, a step-by-step checklist and how to measure it.
+- [Answer engine optimization](https://growwstack.in/blog/answer-engine-optimization-aeo): What AEO is, AEO vs SEO vs GEO, a step-by-step checklist and how to measure it, with Google, Bing, OpenAI and Perplexity crawler sources.
 - [Generative engine optimization](https://growwstack.in/blog/generative-engine-optimization-geo)
 - [AEO and GEO services in India](https://growwstack.in/blog/aeo-geo-services-india): What an AI search agency should deliver, a 90-day plan, measurement and red flags.
 - [E-commerce SEO services in India](https://growwstack.in/blog/ecommerce-seo-services-india): What store SEO should include for Shopify and WooCommerce, the process, and how to choose an agency.

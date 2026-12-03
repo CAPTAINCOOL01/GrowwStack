@@ -1,3 +1,4 @@
+import { ProofAndTrust } from './ProofAndTrust';
 const origin = 'https://growwstack.in';
 const services = [
   { id: 'search-visibility', title: 'SEO, AEO and GEO for business websites', copy: 'Start with your buyers’ questions and a measured search baseline. We connect technical SEO, useful content, internal links and AI search visibility with enquiry and revenue reporting.', scope: 'For businesses evaluating an SEO agency, an AI search audit or ongoing organic growth support. Scope and measurement are agreed before work begins.', links: [{label:'Understand GEO and AI visibility',href:'/blog/generative-engine-optimization-geo'},{label:'Compare AEO with SEO',href:'/blog/answer-engine-optimization-aeo'},{label:'AEO and GEO services: what an agency should deliver',href:'/blog/aeo-geo-services-india'}] },
@@ -42,6 +43,7 @@ export function SearchServices() {
    <p className="gs-minimal__answer">GrowwStack’s SEO services help Indian businesses get more organic traffic from Google, Bing and AI answers, and turn it into enquiries and sales. We fix technical problems, map the searches your buyers make to the right pages, improve and write those pages, build authority and report clicks, rankings and enquiries separately. Organic only: we do not run paid ads.</p>
    <div className="gs-minimal__faq">{deliverables.map(item=><article key={item.title}><h3>{item.title}</h3><p>{item.copy}</p></article>)}</div>
   </section>
+  <ProofAndTrust id="services-proof" />
   {services.map(service=><section key={service.id} id={service.id} className="gs-minimal__section" aria-labelledby={`${service.id}-title`}>
    <h2 id={`${service.id}-title`}>{service.title}</h2>
    <div className="gs-minimal__columns"><article><p>{service.copy}</p><p>{service.scope}</p></article><article><h3>Explore the approach</h3>{service.links.map(link=><p key={link.href}><a href={link.href}>{link.label} →</a></p>)}</article><article><h3>Discuss your requirements</h3><p>Share your business, current website and acquisition challenge. We assess fit before proposing a scope.</p><a href="/contact">Start a conversation →</a></article></div>

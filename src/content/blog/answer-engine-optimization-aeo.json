@@ -2,7 +2,7 @@
   "slug": "answer-engine-optimization-aeo",
   "category": "AEO",
   "publishedAt": "2026-08-31",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-03",
   "readingTime": "10 min read",
   "metaTitle": "Answer Engine Optimization (AEO): A Practical Guide for India",
   "metaDescription": "What answer engine optimization (AEO) is, how it differs from SEO and GEO, how answer engines pick an answer, and a step-by-step AEO checklist.",
@@ -148,6 +148,18 @@
     {
       "title": "Google Search Console Help: Generative AI performance report",
       "url": "https://support.google.com/webmasters/answer/16984139?hl=en"
+    },
+    {
+      "title": "Bing Webmaster Guidelines",
+      "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a"
+    },
+    {
+      "title": "OpenAI: Overview of OpenAI crawlers (OAI-SearchBot, GPTBot)",
+      "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "title": "Perplexity: Perplexity crawlers (PerplexityBot)",
+      "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
     }
   ]
 }

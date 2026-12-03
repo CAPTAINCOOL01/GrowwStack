@@ -156,3 +156,7 @@ body { background: var(--site-bg); }
   .gs-case__nav { width: 100%; justify-content: flex-start; gap: 16px; }
   .gs-case__nav .gs-theme-toggle { margin-left: auto; order: 3; }
 }
+
+/* Guide next step under the intro (3 Dec 2026) */
+.gs-site .gs-post__next { max-width: 68ch; margin: 18px 0 8px; padding: 12px 16px; border: 1px solid var(--site-line, rgba(127,127,127,.25)); border-radius: 8px; font-size: 15px; line-height: 1.6; color: var(--site-muted, inherit); overflow-wrap: anywhere; }
+.gs-site .gs-post__next a { color: var(--site-text, inherit); font-weight: 600; }

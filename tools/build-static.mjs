@@ -237,6 +237,7 @@ ${related
             <h1 class="gs-case__title gs-post__title">${esc(post.title)}</h1>
 
 ${(post.intro || []).map((p) => `            <p class="gs-post__intro">${inline(p)}</p>`).join("\n")}
+${ui.nextStep ? `            <p class="gs-post__next">${ui.nextStep}</p>` : ""}
 
 ${sections}
 
