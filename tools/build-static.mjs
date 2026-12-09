@@ -477,7 +477,8 @@ function studyLd(study) {
       about: study.client
         ? [{ "@type": "Thing", name: study.sector }, { "@type": "Organization", name: study.client.name, url: clientUrl(study) }]
         : { "@type": "Thing", name: study.sector },
-      ...(study.updatedAt ? { dateModified: study.updatedAt } : {}),
+      ...(study.publishedAt || study.updatedAt ? { datePublished: study.publishedAt || study.updatedAt } : {}),
+      ...(study.updatedAt || study.publishedAt ? { dateModified: study.updatedAt || study.publishedAt } : {}),
       isPartOf: { "@id": `${ORIGIN}/#website` },
       publisher: { "@id": `${ORIGIN}/#organization` },
       author: { "@id": `${ORIGIN}/#founder` },
