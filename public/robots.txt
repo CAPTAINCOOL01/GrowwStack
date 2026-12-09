@@ -11,6 +11,22 @@ User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin
 
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin
+
 User-agent: GPTBot
 Allow: /
 Disallow: /admin
@@ -40,4 +56,3 @@ User-agent: Bytespider
 Disallow: /
 
 Sitemap: https://growwstack.in/sitemap.xml
-Host: https://growwstack.in
