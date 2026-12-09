@@ -361,7 +361,7 @@ function indexBody(language) {
               ${language ? `<a href="/blog">${ui.blog}</a> <span aria-hidden="true">/</span><span>${ui.name}</span>` : `<span>${ui.blog}</span>`}
             </nav>
             <p class="gs-eyebrow">${ui.eyebrow}</p>
-            <h1 class="gs-case__title">${ui.title}</h1>
+            <h1 class="gs-case__title">${language ? ui.title : "SEO, AEO and GEO guides to grow organic traffic"}</h1>
             <p class="gs-case__summary">${ui.summary}</p>
             ${languageNav(language, language ? `/blog/${ui.slug}` : "/blog")}
             <ul class="gs-bloglist">
@@ -393,7 +393,7 @@ function studyBody(study) {
           <div class="gs-shell">
             <nav class="gs-case__crumbs" aria-label="Breadcrumb">
               <a href="/">Home</a> <span aria-hidden="true">/</span>
-              <a href="/#partnerships">Case studies</a> <span aria-hidden="true">/</span>
+              <a href="/work">Case studies</a> <span aria-hidden="true">/</span>
               <span>${esc(study.sector)}</span>
             </nav>
 
@@ -491,7 +491,7 @@ function studyLd(study) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: `${ORIGIN}/` },
-        { "@type": "ListItem", position: 2, name: "Case studies", item: `${ORIGIN}/#partnerships` },
+        { "@type": "ListItem", position: 2, name: "Case studies", item: `${ORIGIN}/work` },
         { "@type": "ListItem", position: 3, name: study.title, item: url },
       ],
     },
