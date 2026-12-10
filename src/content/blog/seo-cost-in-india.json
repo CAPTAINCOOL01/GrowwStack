@@ -2,7 +2,7 @@
   "slug": "seo-cost-in-india",
   "category": "SEO",
   "publishedAt": "2026-11-06",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-10",
   "readingTime": "10 min read",
   "metaTitle": "SEO Cost in India: Monthly Pricing, Charges and Quotes",
   "metaDescription": "SEO cost per month in India: published agency price ranges, pricing models, what each business type needs, hidden charges and how to compare SEO quotes.",
@@ -55,6 +55,51 @@
       },
       "after": [
         "Our article on [retainer versus revenue share](/blog/marketing-retainer-vs-revenue-share-cost) compares the two main models with a worked example, and [pay-after-results SEO](/blog/pay-after-results-seo-india) explains how results-linked deals are structured."
+      ]
+    },
+    {
+      "heading": "What Indian agencies charge, by provider type",
+      "paragraphs": [
+        "The ranges below come from the survey of Indian agency price pages (checked November 2026, re-checked December 2026) and match the tiers Google's AI overview now shows for \"seo cost in india\". Treat each figure as the start of a conversation, not a fixed rate: it only means something once you can see the written scope behind it. GrowwStack does not publish a monthly price; selected partners work on [revenue share](/partnership)."
+      ],
+      "table": {
+        "caption": "Published monthly SEO ranges in India by provider type, and what to expect at each level",
+        "head": [
+          "Provider type",
+          "Typical published range (per month)",
+          "What the fee should buy",
+          "Evidence to ask for at this price"
+        ],
+        "rows": [
+          [
+            "Freelancer or solo consultant",
+            "₹5,000–₹25,000",
+            "One person doing focused on-page, content and basic technical work for a small site",
+            "Who exactly does the work, their recent results, and a page-by-page plan for the month"
+          ],
+          [
+            "Small agency / local SEO",
+            "₹15,000–₹40,000",
+            "Google Business Profile, a few service or location pages, reviews and basic reporting for a local business",
+            "A named local-pack and ranking baseline, and the reviews and citations process in writing"
+          ],
+          [
+            "Mid-size agency",
+            "₹25,000–₹75,000",
+            "A content programme, technical fixes, structured data and enquiry tracking for a B2B, manufacturer or growing store",
+            "A 30/60/90-day page plan, Search Console access in your own name, and clicks-and-enquiries reporting"
+          ],
+          [
+            "Enterprise or digital-PR-led",
+            "₹1,00,000–₹3,00,000+",
+            "A large content and technical programme with genuine link outreach and digital PR for a competitive national brand",
+            "The link and PR method (no paid-link schemes), senior staff names, and a revenue or pipeline model"
+          ]
+        ]
+      },
+      "after": [
+        "Add 18% GST to any of these figures: Indian agencies charge GST on their fees, so a ₹30,000-a-month quote actually costs ₹35,400 with tax. Always ask whether a price is inclusive or exclusive of GST before you compare two quotes.",
+        "One-time work, such as an SEO or AEO/GEO audit, is usually quoted separately (commonly ₹10,000 to over ₹1,00,000 depending on site size) rather than inside the monthly fee. A useful audit ends in a prioritised list of fixes, not just a score."
       ]
     },
     {
@@ -181,6 +226,10 @@
       "a": "A small local business usually needs less monthly work than a large store, so it tends to sit at the lower end of the published ranges. Ask for a written list of what will be done each month and judge the charge against that, not against another agency’s headline price."
     },
     {
+      "q": "Is GST included in SEO prices in India?",
+      "a": "Usually not in the headline figure. Indian agencies charge 18% GST on their fees, so a ₹30,000-a-month retainer actually costs ₹35,400 with tax. Ask whether a quote is inclusive or exclusive of GST before you compare it with another."
+    },
+    {
       "q": "Is cheap SEO worth it?",
       "a": "Sometimes, for a small local business with a simple site. But very low prices usually mean templated work, keyword packages or low-quality links. Check what is done each month and whether you will see Search Console clicks and enquiries in the reports."
     },
@@ -216,6 +265,10 @@
     {
       "title": "Google Search Central: Optimizing your website for generative AI features",
       "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    },
+    {
+      "title": "Central Board of Indirect Taxes and Customs (CBIC): Goods and Services Tax",
+      "url": "https://cbic-gst.gov.in/"
     }
   ]
 }
