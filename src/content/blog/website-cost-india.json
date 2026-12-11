@@ -2,8 +2,8 @@
   "slug": "website-cost-india",
   "category": "Pricing",
   "publishedAt": "2026-08-31",
-  "updatedAt": "2026-11-10",
-  "readingTime": "9 min read",
+  "updatedAt": "2026-12-11",
+  "readingTime": "12 min read",
   "metaTitle": "Website Development Cost in India (2026): Honest Breakdown",
   "metaDescription": "Website cost in India in 2026: about ₹10,000–15,000 for a template site, ₹1–5 lakh for a custom business site, plus the running costs quotes leave out.",
   "title": "Website development cost in India: what you should pay and why",
@@ -19,15 +19,113 @@
         "The table below groups the ranges that Indian web agencies and hosting companies publish on the pages that rank for \"website development cost in India\". Treat it as a map of the market, not a price list: every supplier defines \"basic\" and \"custom\" a little differently."
       ],
       "table": {
-        "caption": "Published website price ranges in India (pages checked 10 Nov 2026)",
-        "head": ["Type of website", "What you usually get", "Published ranges", "Good fit when"],
+        "caption": "Published website price ranges in India (pages checked 10 Nov and 11 Dec 2026)",
+        "head": [
+          "Type of website",
+          "What you usually get",
+          "Published ranges",
+          "Good fit when"
+        ],
         "rows": [
-          ["Template or basic business site", "A ready theme with your text, images and a contact form; usually 5–10 pages", "From about ₹10,000–₹15,000; small-business ranges up to about ₹1,00,000", "You need credibility: somewhere to send people who already know you"],
-          ["Custom-designed business site", "Designed pages for your offer, written content, basic SEO and analytics", "About ₹1,00,000–₹5,00,000 or more", "The site must win enquiries from people who do not know you yet"],
-          ["Custom platform or web application", "Accounts, dashboards, bookings, complex catalogues or integrations built to your process", "Top of the published ranges: ₹10,00,000 or more", "The website is part of how the business runs, not only how it is found"],
-          ["Freelancer by the hour", "Time on a defined task: a fix, a page, a migration", "About ₹1,000–₹3,000 an hour for independent designers", "The job is small and you can brief it precisely"]
+          [
+            "Template or basic business site",
+            "A ready theme with your text, images and a contact form; usually 5–10 pages",
+            "From about ₹10,000–₹15,000; small-business ranges up to about ₹1,00,000",
+            "You need credibility: somewhere to send people who already know you"
+          ],
+          [
+            "Custom-designed business site",
+            "Designed pages for your offer, written content, basic SEO and analytics",
+            "About ₹1,00,000–₹5,00,000 or more",
+            "The site must win enquiries from people who do not know you yet"
+          ],
+          [
+            "E-commerce store",
+            "Product catalogue, cart, payment gateway, order and shipping set-up",
+            "From about ₹25,000–₹80,000 for a small store; ₹5,00,000–₹8,00,000 or more for large catalogues and custom features",
+            "You sell online and the website is the shop"
+          ],
+          [
+            "Custom platform or web application",
+            "Accounts, dashboards, bookings, complex catalogues or integrations built to your process",
+            "Top of the published ranges: ₹10,00,000 or more",
+            "The website is part of how the business runs, not only how it is found"
+          ],
+          [
+            "Freelancer by the hour",
+            "Time on a defined task: a fix, a page, a migration",
+            "About ₹1,000–₹3,000 an hour for independent designers",
+            "The job is small and you can brief it precisely"
+          ]
         ]
       }
+    },
+    {
+      "heading": "Website cost in India by platform",
+      "paragraphs": [
+        "The platform changes two bills: what the build costs and what you pay every month after launch. These are the build ranges published by Indian agencies on pages that rank for website cost searches (checked 11 December 2026). The recurring column matters as much as the build price, because it is the part you keep paying."
+      ],
+      "after": [
+        "There is no best platform in general, only a best fit for what the site has to do. Our comparison of [website builders and custom code](/blog/website-builder-vs-custom-code) covers the trade-offs in more depth."
+      ],
+      "table": {
+        "caption": "Published build ranges by platform (pages checked 11 Dec 2026)",
+        "head": [
+          "Platform",
+          "Published build ranges",
+          "Recurring costs to budget for",
+          "Good fit when"
+        ],
+        "rows": [
+          [
+            "WordPress",
+            "About ₹25,000–₹1,50,000; up to ₹3,00,000 on some pages",
+            "Hosting, premium themes and plugins, regular updates",
+            "A business site or blog that your team will edit often"
+          ],
+          [
+            "Shopify",
+            "About ₹25,000–₹3,00,000",
+            "Shopify's monthly plan, app subscriptions and payment fees",
+            "An online store that needs to launch quickly"
+          ],
+          [
+            "WooCommerce",
+            "About ₹80,000–₹5,00,000",
+            "Hosting, plugins, updates and security",
+            "A store that needs more control than Shopify gives"
+          ],
+          [
+            "Custom code (for example React or Next.js)",
+            "About ₹60,000–₹2,50,000 or more for a site; ₹3,00,000–₹20,00,000 or more for a web application",
+            "Hosting and developer time for every change",
+            "Speed, search performance or features no template supports"
+          ],
+          [
+            "Website builder (for example Webflow or Wix)",
+            "Low build cost if you do it yourself; agency builds about ₹60,000–₹2,50,000 on Webflow",
+            "The builder's monthly plan, for as long as the site runs",
+            "A design-led marketing site with few integrations"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "E-commerce website cost in India",
+      "paragraphs": [
+        "An online store costs more than a business site of the same size because it has more moving parts: a product catalogue, cart and checkout, a payment gateway, cash-on-delivery rules, shipping, tax on invoices and order emails. The ranges published by Indian agencies start at about ₹25,000–₹80,000 for a small store and run to ₹5,00,000–₹8,00,000 or more for large catalogues or custom features (checked 11 December 2026).",
+        "Four things decide where a store lands in that range:"
+      ],
+      "list": [
+        "Catalogue size and how many product variants (size, colour, pack) each product has",
+        "Payments and delivery: gateway set-up, cash on delivery, shipping partners and return rules",
+        "Integrations with inventory, accounting, WhatsApp or a marketplace",
+        "Product and category pages written to be found in search, not only uploaded"
+      ],
+      "listType": "bullet",
+      "after": [
+        "The last point is the one most store quotes leave out. A store that nobody finds sells nothing, so budget for category and product pages that answer what buyers search for; our [e-commerce category page SEO checklist](/blog/ecommerce-category-page-seo-checklist) and [e-commerce SEO services guide](/blog/ecommerce-seo-services-india) show what that work involves."
+      ]
     },
     {
       "heading": "What the cheapest tier really is",
@@ -61,21 +159,59 @@
       ]
     },
     {
+      "heading": "How long a website takes to build",
+      "paragraphs": [
+        "The same agency pages publish timelines alongside their prices (checked 11 December 2026). As a rough guide: a one-page or basic site takes one to six weeks, a business site with designed pages two to ten weeks, an e-commerce store four to fourteen weeks, and a custom web application three to six months or more.",
+        "In practice the build is rarely the slow part. Most projects wait on content, approvals and product data, which is why the question of who writes the words (see the content section above) belongs in the first conversation, not the last."
+      ]
+    },
+    {
       "heading": "Yearly running costs after launch",
       "paragraphs": [
         "The build price is only the first bill. Every website also carries costs that repeat, and quotes often leave them out:"
       ],
       "table": {
         "caption": "Recurring website costs to ask about",
-        "head": ["Cost", "What it covers", "Question to ask"],
+        "head": [
+          "Cost",
+          "What it covers",
+          "Question to ask"
+        ],
         "rows": [
-          ["Domain renewal", "Your web address, renewed every year", "Is the domain registered in my name?"],
-          ["Hosting", "The server or platform the site runs on", "Is hosting included, and what does it cost from year two?"],
-          ["Platform and plugin fees", "Builder plans, Shopify apps, paid themes or plugins", "Which subscriptions will I be paying, and to whom?"],
-          ["Maintenance and security", "Updates, backups, fixing what breaks", "Who updates the site, and how fast are problems fixed?"],
-          ["Content and SEO", "New pages, guides and improvements that bring visitors", "Is anyone responsible for traffic after launch?"]
+          [
+            "Domain renewal",
+            "Your web address, renewed every year",
+            "Is the domain registered in my name?"
+          ],
+          [
+            "Hosting",
+            "The server or platform the site runs on",
+            "Is hosting included, and what does it cost from year two?"
+          ],
+          [
+            "Platform and plugin fees",
+            "Builder plans, Shopify apps, paid themes or plugins",
+            "Which subscriptions will I be paying, and to whom?"
+          ],
+          [
+            "Maintenance and security",
+            "Updates, backups, fixing what breaks",
+            "Who updates the site, and how fast are problems fixed?"
+          ],
+          [
+            "Content and SEO",
+            "New pages, guides and improvements that bring visitors",
+            "Is anyone responsible for traffic after launch?"
+          ]
         ]
       }
+    },
+    {
+      "heading": "GST on website development quotes",
+      "paragraphs": [
+        "Website development is a taxable service in India, and agencies registered for GST add 18% to their fee. A ₹80,000 quote that is exclusive of GST costs ₹94,400 once tax is added. Some quotes state their price inclusive of GST and some do not, so ask before you compare two of them.",
+        "If your business is registered for GST, ask your accountant whether you can claim input tax credit on the website invoice. Make sure the invoice carries your business name and GSTIN."
+      ]
     },
     {
       "heading": "Why a website that is never touched again loses value",
@@ -151,16 +287,63 @@
     {
       "q": "Is a cheap website a bad idea?",
       "a": "Not always. If people already know you and only need to check you exist, a well-made template site is enough. It becomes a bad idea when the site is meant to bring in customers but nobody is paid to make that happen."
+    },
+    {
+      "q": "How much does an e-commerce website cost in India?",
+      "a": "Indian agencies publish ranges from about ₹25,000–₹80,000 for a small store to ₹5,00,000–₹8,00,000 or more for large catalogues and custom features (checked 11 December 2026). Catalogue size, payments and delivery set-up, and integrations explain most of the difference."
+    },
+    {
+      "q": "Is WordPress or Shopify cheaper for a website in India?",
+      "a": "For a business site that is not a shop, WordPress builds usually cost less (published ranges of about ₹25,000–₹1,50,000). For an online store, Shopify builds are often quick to launch (about ₹25,000–₹3,00,000), but you also pay Shopify's monthly plan and app fees for as long as the store runs."
+    },
+    {
+      "q": "Is GST included in website development quotes?",
+      "a": "Not always. GST-registered agencies add 18% to their fee, so an ₹80,000 quote exclusive of GST costs ₹94,400. Ask whether each quote is inclusive or exclusive of GST before comparing them."
+    },
+    {
+      "q": "How long does it take to build a website in India?",
+      "a": "Published timelines run from one to six weeks for a basic site, two to ten weeks for a business site, four to fourteen weeks for an e-commerce store and three to six months or more for a custom web application. Content and approvals are usually what delay a project."
     }
   ],
   "takeaway": "Website cost in India tracks scope, content ownership, platform, integrations and whether anyone runs the site after launch. Decide first whether the site is a credibility asset or a revenue channel; the honest budget follows from that answer.",
-  "related": ["website-builder-vs-custom-code", "free-website-revenue-share-india", "seo-cost-in-india", "website-lead-generation-system"],
+  "related": [
+    "website-builder-vs-custom-code",
+    "free-website-revenue-share-india",
+    "seo-cost-in-india",
+    "website-lead-generation-system"
+  ],
   "sources": [
-    { "title": "GoDaddy India: How much does it cost to build a website in India", "url": "https://www.godaddy.com/resources/in/skills/cost-to-build-a-website-in-india" },
-    { "title": "Akoode: Website development cost in India", "url": "https://www.akoode.com/blog/website-development-cost-in-india" },
-    { "title": "Secuodsoft: Website development cost in India", "url": "https://www.secuodsoft.com/blog/web-development/website-development-cost-in-india.php" },
-    { "title": "Zethic: Website development cost in India 2026", "url": "https://zethic.com/website-development-cost-in-india-2026-full-price-breakdown/" },
-    { "title": "OrangeMantra: Website development cost in India", "url": "https://www.orangemantra.com/blog/guide-on-determining-website-development-cost/" },
-    { "title": "Google Search Central: SEO starter guide", "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" }
+    {
+      "title": "GoDaddy India: How much does it cost to build a website in India",
+      "url": "https://www.godaddy.com/resources/in/skills/cost-to-build-a-website-in-india"
+    },
+    {
+      "title": "Akoode: Website development cost in India",
+      "url": "https://www.akoode.com/blog/website-development-cost-in-india"
+    },
+    {
+      "title": "Secuodsoft: Website development cost in India",
+      "url": "https://www.secuodsoft.com/blog/web-development/website-development-cost-in-india.php"
+    },
+    {
+      "title": "Zethic: Website development cost in India 2026",
+      "url": "https://zethic.com/website-development-cost-in-india-2026-full-price-breakdown/"
+    },
+    {
+      "title": "OrangeMantra: Website development cost in India",
+      "url": "https://www.orangemantra.com/blog/guide-on-determining-website-development-cost/"
+    },
+    {
+      "title": "NoohArk: Website development cost in India (2026)",
+      "url": "https://www.noohark.com/blog/website-development-cost-in-india"
+    },
+    {
+      "title": "Central Board of Indirect Taxes and Customs (CBIC): Goods and Services Tax",
+      "url": "https://cbic-gst.gov.in/"
+    },
+    {
+      "title": "Google Search Central: SEO starter guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    }
   ]
 }
