@@ -2,7 +2,7 @@
   "slug": "generative-engine-optimization-geo",
   "category": "GEO",
   "publishedAt": "2026-08-31",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-12",
   "readingTime": "11 min read",
   "metaTitle": "Generative Engine Optimization (GEO): A Guide for India",
   "metaDescription": "What generative engine optimization (GEO) is, how AI answers pick sources, GEO vs SEO vs AEO, a 10-step checklist and how to measure AI visibility.",
@@ -40,13 +40,43 @@
       ],
       "table": {
         "caption": "How the three labels are usually used",
-        "head": ["", "SEO", "AEO", "GEO"],
+        "head": [
+          "",
+          "SEO",
+          "AEO",
+          "GEO"
+        ],
         "rows": [
-          ["Main goal", "Rank pages in search results and earn clicks", "Be the direct answer to a specific question", "Be mentioned, described correctly and cited in AI-generated answers"],
-          ["Where it shows", "Google and Bing results pages", "Featured snippets, People Also Ask, voice and AI answers", "AI Overviews, AI Mode, ChatGPT, Perplexity, Copilot, Gemini"],
-          ["Core work", "Technical health, content, internal links, backlinks", "Question research, answer-first writing, clear structure", "All of SEO and AEO, plus entity consistency and third-party mentions"],
-          ["How to measure", "Search Console clicks, impressions, positions", "Snippet and answer ownership for target questions", "Search Console Generative AI report, Bing AI Performance report, assistant referrals, a dated prompt panel"],
-          ["What it cannot promise", "A fixed ranking", "A guaranteed answer box", "A guaranteed citation in any assistant"]
+          [
+            "Main goal",
+            "Rank pages in search results and earn clicks",
+            "Be the direct answer to a specific question",
+            "Be mentioned, described correctly and cited in AI-generated answers"
+          ],
+          [
+            "Where it shows",
+            "Google and Bing results pages",
+            "Featured snippets, People Also Ask, voice and AI answers",
+            "AI Overviews, AI Mode, ChatGPT, Perplexity, Copilot, Gemini"
+          ],
+          [
+            "Core work",
+            "Technical health, content, internal links, backlinks",
+            "Question research, answer-first writing, clear structure",
+            "All of SEO and AEO, plus entity consistency and third-party mentions"
+          ],
+          [
+            "How to measure",
+            "Search Console clicks, impressions, positions",
+            "Snippet and answer ownership for target questions",
+            "Search Console Generative AI report, Bing AI Performance report, assistant referrals, a dated prompt panel"
+          ],
+          [
+            "What it cannot promise",
+            "A fixed ranking",
+            "A guaranteed answer box",
+            "A guaranteed citation in any assistant"
+          ]
         ]
       },
       "after": [
@@ -64,6 +94,56 @@
         "Rewriting everything \"for AI\". Write for the buyer; AI systems understand synonyms.",
         "Buying or faking mentions. Inauthentic mentions are not as helpful as they look, and spam systems are designed to discount them.",
         "Treating structured data as a GEO trick. Schema is not required for AI features. Keep it accurate because it helps rich results and clarity, not because it guarantees a citation."
+      ]
+    },
+    {
+      "heading": "Should you block AI crawlers? The controls you actually have",
+      "paragraphs": [
+        "Most Indian businesses want to be found in AI answers, so the usual mistake is blocking the wrong crawler by accident, not too little blocking. Google separates three uses of your content: showing it in Search, grounding AI answers in Search (AI Overviews and AI Mode), and training or grounding its other AI products such as the Gemini app. Each has its own control, and Google says none of these controls is used as a ranking signal for ordinary Search.",
+        "OpenAI makes a similar split: OAI-SearchBot fetches pages for ChatGPT search results, while GPTBot collects data for model training. You can allow the first and block the second in robots.txt."
+      ],
+      "table": {
+        "caption": "Which control does what (from Google's and OpenAI's documentation)",
+        "head": [
+          "What you want",
+          "Control to use",
+          "Where you set it"
+        ],
+        "rows": [
+          [
+            "Appear in Google Search and its AI Overviews and AI Mode (the default)",
+            "Nothing to change: keep pages crawlable and indexable",
+            "-"
+          ],
+          [
+            "Stay in Google Search but keep your links and content out of AI Overviews and AI Mode",
+            "Search generative AI control (\"Exclude my site's links and content from Search generative AI features\")",
+            "Search Console settings"
+          ],
+          [
+            "Stay in Google Search, including AI Overviews, but limit training and grounding for other Google AI products",
+            "Disallow Google-Extended",
+            "robots.txt"
+          ],
+          [
+            "Limit how much of a page can be quoted, or keep one passage out of AI answers",
+            "max-snippet, nosnippet or the data-nosnippet attribute",
+            "Page HTML or X-Robots-Tag header"
+          ],
+          [
+            "Keep a page out of Google Search and its AI features completely",
+            "noindex",
+            "Page HTML or X-Robots-Tag header"
+          ],
+          [
+            "Appear in ChatGPT search but not in OpenAI training data",
+            "Allow OAI-SearchBot, disallow GPTBot",
+            "robots.txt"
+          ]
+        ]
+      },
+      "after": [
+        "Before you block anything, check your robots.txt and your CDN or firewall rules. Bot-protection settings sometimes block AI search crawlers that the owner never meant to block, and a crawler that cannot fetch a page cannot cite it."
       ]
     },
     {
@@ -89,6 +169,7 @@
       "heading": "How to measure GEO without fooling yourself",
       "paragraphs": [
         "Google Search Console now has a Generative AI performance report for supported features, including AI Overviews and AI Mode, with impressions by page, country, device and date. Bing Webmaster Tools has added an AI Performance report. These are the only first-party numbers available, so start there.",
+        "Search Console's Insights report also groups the searches that led to your site appearing in AI Overviews and AI Mode, and shows impression share: how often AI answers for a query group included a link to your site. Google suggests using groups that are trending up to decide what to write next, and checking pages with a low share on topics that matter to your business for accuracy and freshness.",
         "For ChatGPT, Perplexity and Gemini there is no full report. Keep a fixed panel of 10–20 buyer questions and check them on a set day each week or fortnight, logged out, recording the date, engine, exact question, whether you were cited, which URL, and which competitors appeared. Answers vary between runs, so treat the panel as a sample, not market share.",
         "In GA4, look at referrals from chatgpt.com, perplexity.ai, copilot.microsoft.com and gemini.google.com, and connect them to enquiries. Keep five numbers separate: mentions, AI impressions, visits, saved enquiries and qualified opportunities. An increase in mentions is not an increase in revenue until the later numbers move too."
       ]
@@ -119,9 +200,22 @@
       "q": "Is GEO different from SEO?",
       "a": "Mostly no. AI answers retrieve pages from search indexes, so indexing, useful content and authority still decide most of the outcome. GEO adds a focus on entity consistency, third-party mentions and measuring AI visibility separately from ordinary rankings."
     },
-    { "q": "Why does GEO matter for businesses?", "a": "Buyers now ask full questions and often read an AI-generated answer before any list of links. If that answer names your competitors, or states wrong facts about you, you lose the enquiry before a click happens. Google now reports how often your pages appear in AI Overviews and AI Mode in Search Console's Generative AI report, so this visibility can be measured like ordinary search." },
-    { "q": "Is generative engine optimization worth it, or is it too early?", "a": "It is not too early for the low-cost parts: making sure your key pages are indexed, your business facts are the same everywhere, and your pages answer the questions buyers ask. That work also helps normal Google and Bing rankings, so little is wasted. Be careful with spending on tools or services that promise AI rankings; start with a fixed list of 10 to 20 buyer questions, record today's answers, and judge any work against that baseline." },
-    { "q": "Which GEO platform is best for Indian e-commerce brands?", "a": "There is no single GEO platform that makes AI answers cite a store. Start with the free sources Google and Bing provide: Search Console (including the Generative AI report), Merchant Center product data, which Google says can help products appear in AI responses, and Bing Webmaster Tools. Paid AI-visibility trackers only sample answers to the prompts you give them, so choose one only if it tracks your own buyer questions for India. For the work itself, see [e-commerce SEO services](/blog/ecommerce-seo-services-india)." },
+    {
+      "q": "Is GEO replacing SEO?",
+      "a": "No. Google says its generative AI features are rooted in its core Search ranking and quality systems, and that SEO best practices still apply to them. GEO adds work on top of SEO, such as consistent business facts, third-party mentions and measuring AI visibility, but a page that is not indexed or does not rank for related searches is unlikely to be cited."
+    },
+    {
+      "q": "Why does GEO matter for businesses?",
+      "a": "Buyers now ask full questions and often read an AI-generated answer before any list of links. If that answer names your competitors, or states wrong facts about you, you lose the enquiry before a click happens. Google now reports how often your pages appear in AI Overviews and AI Mode in Search Console's Generative AI report, so this visibility can be measured like ordinary search."
+    },
+    {
+      "q": "Is generative engine optimization worth it, or is it too early?",
+      "a": "It is not too early for the low-cost parts: making sure your key pages are indexed, your business facts are the same everywhere, and your pages answer the questions buyers ask. That work also helps normal Google and Bing rankings, so little is wasted. Be careful with spending on tools or services that promise AI rankings; start with a fixed list of 10 to 20 buyer questions, record today's answers, and judge any work against that baseline."
+    },
+    {
+      "q": "Which GEO platform is best for Indian e-commerce brands?",
+      "a": "There is no single GEO platform that makes AI answers cite a store. Start with the free sources Google and Bing provide: Search Console (including the Generative AI report), Merchant Center product data, which Google says can help products appear in AI responses, and Bing Webmaster Tools. Paid AI-visibility trackers only sample answers to the prompts you give them, so choose one only if it tracks your own buyer questions for India. For the work itself, see [e-commerce SEO services](/blog/ecommerce-seo-services-india)."
+    },
     {
       "q": "What is the difference between GEO and AEO?",
       "a": "AEO (answer engine optimization) usually means structuring content so it becomes the direct answer to a specific question. GEO usually means how your business is represented across AI-generated answers. The same accurate, well-structured page supports both. See the [AEO guide](/blog/answer-engine-optimization-aeo)."
@@ -170,6 +264,10 @@
     {
       "title": "OpenAI: Overview of OpenAI crawlers",
       "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "title": "Google Search Central: Control how your content is used for generative AI at Google",
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
     }
   ]
 }
