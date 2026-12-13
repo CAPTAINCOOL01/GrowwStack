@@ -2,7 +2,7 @@
   "slug": "seo-aeo-geo-audit-brief-india",
   "category": "Organic growth",
   "publishedAt": "2026-10-24",
-  "readingTime": "9 min read",
+  "readingTime": "11 min read",
   "metaTitle": "SEO, AEO and GEO Audit Checklist: What an Audit Should Check",
   "metaDescription": "An SEO, AEO and GEO audit checklist for Indian businesses: what each audit checks, the evidence to ask for, acceptance checks and a fair agency brief.",
   "title": "SEO, AEO and GEO Audit: Checklist and What an Agency Should Deliver",
@@ -71,7 +71,112 @@
         "Reports use fixed date ranges, a fixed query cohort and separate brand from non-brand.",
         "Every fix has an acceptance check and a date on which it will be reviewed."
       ],
-      "listType": "ordered"
+      "listType": "number"
+    },
+    {
+      "heading": "AEO audit checklist: 7 checks you can run yourself",
+      "paragraphs": [
+        "An AEO audit checklist tests whether your pages answer buyer questions clearly enough to be quoted. Pick the ten questions your sales team hears most, open the page that should answer each one, and mark every check as pass or fail. You need only a browser and Search Console."
+      ],
+      "table": {
+        "caption": "AEO audit checklist with the test and the pass mark",
+        "head": [
+          "Check",
+          "How to test it",
+          "Pass when"
+        ],
+        "rows": [
+          [
+            "1. Question coverage",
+            "List ten real buyer questions and search your own site for each",
+            "Every question has one page that answers it"
+          ],
+          [
+            "2. Answer position",
+            "Open the page on a phone and read the first screen",
+            "The direct answer appears before any company introduction"
+          ],
+          [
+            "3. Answer on its own",
+            "Copy the answer paragraph into a blank note",
+            "It still makes sense without the rest of the page"
+          ],
+          [
+            "4. Format",
+            "Compare the answer with the question type",
+            "Steps are a list, comparisons are a table, definitions are a short paragraph"
+          ],
+          [
+            "5. Evidence",
+            "Look for the source, date or method behind each number",
+            "A reader can check the claim"
+          ],
+          [
+            "6. Structured data",
+            "Run the URL through Google's Rich Results Test",
+            "No errors, and the markup matches the visible text"
+          ],
+          [
+            "7. Snippet permission",
+            "Search the page source for nosnippet and max-snippet",
+            "No rule hides text you want quoted"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "GEO audit checklist: 7 checks for AI search",
+      "paragraphs": [
+        "A GEO audit checklist tests whether AI search can reach your pages, describe your business correctly and link to you. Google says a page must be indexed and eligible to show with a snippet before it can appear in its generative AI features, so start with access and only then look at citations."
+      ],
+      "table": {
+        "caption": "GEO audit checklist with the test and the pass mark",
+        "head": [
+          "Check",
+          "How to test it",
+          "Pass when"
+        ],
+        "rows": [
+          [
+            "1. Google eligibility",
+            "Inspect your main pages in Search Console",
+            "The card says the URL is on Google"
+          ],
+          [
+            "2. Google AI setting",
+            "Check the Search generative AI setting in Search Console",
+            "Your site is included"
+          ],
+          [
+            "3. ChatGPT search access",
+            "Read robots.txt for OAI-SearchBot",
+            "It is not blocked. Blocking GPTBot is a separate choice about model training"
+          ],
+          [
+            "4. Business facts",
+            "Compare name, service, city and founder on your site, Google Business Profile and directories",
+            "Every source says the same thing"
+          ],
+          [
+            "5. Brand prompt",
+            "Ask each AI engine, logged out, who your company is and what it does",
+            "The answer describes your business and not one with a similar name"
+          ],
+          [
+            "6. Buyer prompts",
+            "Ask five buying questions three times each, and note the date, engine, brands named and links",
+            "You have a dated baseline, even if you are not named yet"
+          ],
+          [
+            "7. First-party numbers",
+            "Open the Generative AI report in Search Console",
+            "You know which of your pages already appear"
+          ]
+        ]
+      },
+      "after": [
+        "Fix what fails in this order: blocked or unindexed pages first, because nothing else works without them; then wrong facts about your business, starting with your own site; then weak answers on pages that already get impressions. Repeat the same prompts after four weeks and compare them with the first record. The [GEO guide](/blog/generative-engine-optimization-geo) covers the crawler controls in more detail."
+      ]
     },
     {
       "heading": "Write the business problem in one paragraph",
@@ -158,10 +263,18 @@
     {
       "title": "Google Search Central: Page indexing report",
       "url": "https://support.google.com/webmasters/answer/7440203"
+    },
+    {
+      "title": "Google Search Central: Guide to optimizing for generative AI features",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    },
+    {
+      "title": "OpenAI: Overview of OpenAI crawlers",
+      "url": "https://developers.openai.com/api/docs/bots"
     }
   ],
   "takeaway": "Use the worksheet with your own business facts and search data. For help connecting search visibility with qualified enquiries, [describe your business to GrowwStack](/contact).",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-13",
   "faqHeading": "SEO, AEO and GEO audit: common questions",
   "faq": [
     {
@@ -183,6 +296,14 @@
     {
       "q": "What should I share with an agency for the audit?",
       "a": "Read access to your own Search Console property and analytics, the list of products or services that matter most, and examples of good enquiries or orders. Keep ownership of the domain and accounts with your business and give only the access the work needs."
+    },
+    {
+      "q": "Can I do an AEO or GEO audit myself?",
+      "a": "Yes, for a small site. The checks above need only a browser, Google's Rich Results Test and access to your own Search Console. Bring in help when the fixes need a developer, when many pages compete for the same question, or when AI answers keep confusing your business with another one."
+    },
+    {
+      "q": "Do I need llms.txt to pass a GEO audit?",
+      "a": "Not for Google. Google says Search, including its generative AI features, does not use llms.txt or other special AI files. Treat the file as an optional experiment and do not let its absence count as a failed check."
     }
   ]
 }
