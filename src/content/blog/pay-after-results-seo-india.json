@@ -2,8 +2,8 @@
   "slug": "pay-after-results-seo-india",
   "category": "Agency selection",
   "publishedAt": "2026-10-24",
-  "updatedAt": "2026-11-25",
-  "readingTime": "7 min read",
+  "updatedAt": "2026-12-14",
+  "readingTime": "10 min read",
   "metaTitle": "Pay for Results SEO in India: What to Agree First",
   "metaDescription": "Pay for results SEO, pay after work or revenue share? What each model pays for, how a result is defined and what to agree in writing first.",
   "title": "Pay after results SEO in India: what exactly are you paying for?",
@@ -20,6 +20,52 @@
         "Pay after rankings ties some payment to a search-position measure. Pay per lead uses an agreed enquiry definition. Revenue share uses a defined revenue base. A hybrid may combine fixed and variable charges. None of these labels removes the need to understand costs, ownership, scope and termination.",
         "If an agency calls itself performance-based, ask which of those units it uses and why that unit matches your business. A manufacturer quoting complex machinery and a store selling an available product may need different qualification and attribution rules."
       ]
+    },
+    {
+      "heading": "Pay for performance SEO: the four models compared",
+      "paragraphs": [
+        "Pay for performance SEO, pay per performance SEO and pay for results SEO are names for the same idea: part or all of the fee waits for an agreed, measured outcome. What changes from one agency to the next is the trigger. These are the four you will meet most often."
+      ],
+      "table": {
+        "caption": "Pay for performance SEO models, what triggers the payment and what to check",
+        "head": [
+          "Model",
+          "You pay when",
+          "What it pushes the agency to do",
+          "Check before signing",
+          "Suits"
+        ],
+        "rows": [
+          [
+            "Pay per ranking",
+            "A listed keyword reaches an agreed position",
+            "Move the listed keywords, including easy ones nobody searches",
+            "Who picks the keywords, the source of the position, and what happens if it drops",
+            "A short list of terms you already know bring buyers"
+          ],
+          [
+            "Pay per lead",
+            "An enquiry meets the agreed definition",
+            "Raise the number of enquiries",
+            "The written definition of a qualified lead, duplicates and rejections",
+            "Clinics, services and manufacturers with a sales team that replies quickly"
+          ],
+          [
+            "Revenue share",
+            "Attributable orders are paid for and kept",
+            "Grow orders, not only visits",
+            "Baseline, channel scope, returns and who holds the order data",
+            "Online stores and brands that can trace an order to its source"
+          ],
+          [
+            "Hybrid",
+            "A smaller fixed fee is due, plus a bonus above a baseline",
+            "Keep steady work going and beat the baseline",
+            "Whether the baseline is realistic and how the bonus is worked out",
+            "Work with a long build phase before results can show"
+          ]
+        ]
+      }
     },
     {
       "heading": "What counts as an SEO result?",
@@ -47,6 +93,65 @@
       "paragraphs": [
         "Define the baseline, channel scope and treatment of returns, cancellations, repeat purchases and assisted sales. Revenue and profit are different measures. A fee that appears affordable on sales can be difficult to sustain after fulfilment and returns.",
         "Keep the underlying records in business-owned systems. Analytics can help investigate acquisition paths, but it is not a substitute for an agreed order and revenue definition. Use the [revenue-share attribution checklist](/blog/revenue-share-marketing-attribution-checklist) before discussing a share."
+      ]
+    },
+    {
+      "heading": "Profit share SEO or revenue share SEO: which base is used?",
+      "paragraphs": [
+        "Profit share SEO means the agency's share is worked out on the profit from attributable sales. Revenue share uses the sale value itself. The two sound alike, but the same orders give very different bases, so the contract should name one and list every deduction.",
+        "The example below is an illustration with round numbers, not a GrowwStack client or a quoted fee."
+      ],
+      "table": {
+        "caption": "Illustration: one month of orders attributed to organic search",
+        "head": [
+          "Step",
+          "Amount",
+          "What to agree in writing"
+        ],
+        "rows": [
+          [
+            "Orders attributed to organic search",
+            "₹5,00,000",
+            "How an order is linked to organic search"
+          ],
+          [
+            "Less cancellations and returns",
+            "₹50,000",
+            "The return window before a sale counts"
+          ],
+          [
+            "Net revenue: the base for revenue share",
+            "₹4,50,000",
+            "Whether GST and shipping are left out"
+          ],
+          [
+            "Less product, packing and delivery cost",
+            "₹3,15,000",
+            "Which costs count and who confirms them"
+          ],
+          [
+            "Gross profit: the base for profit share",
+            "₹1,35,000",
+            "Whether salaries, rent and ads are also deducted"
+          ]
+        ]
+      },
+      "after": [
+        "A profit base protects a thin-margin business, but both sides have to agree on which costs count and you have to open your cost sheet. A revenue base is simpler to verify from order records, but the share has to be one your margin can carry after returns, shipping and GST."
+      ]
+    },
+    {
+      "heading": "What does pay for performance SEO cost?",
+      "paragraphs": [
+        "Few agencies publish a rate, because the price depends on the keywords, the starting point and the trigger. The public figures that do exist are mostly from outside India, so use them to understand the structure and not as an Indian price list."
+      ],
+      "list": [
+        "ResultFirst, which sells the model, uses $150 per ranked keyword a month in the billing example on its own service page (checked 14 December 2026).",
+        "SE Ranking says only 6% of the agencies in its pricing survey use pay for performance, and that they combine it with other models.",
+        "In Ahrefs' survey of 439 SEO providers, 78.2% charge a monthly retainer. Pay for performance is the exception, so expect fewer agencies to compare."
+      ],
+      "after": [
+        "Compare the likely total over 12 to 18 months, not the first invoice. A per-keyword fee can repeat for every month a ranking holds, while a retainer stops when you stop the work. For Indian monthly ranges, see [SEO cost in India](/blog/seo-cost-in-india)."
       ]
     },
     {
@@ -93,6 +198,18 @@
     {
       "title": "Search Console: Performance report",
       "url": "https://support.google.com/webmasters/answer/7576553"
+    },
+    {
+      "title": "SE Ranking: Does pay-for-performance SEO really save you money?",
+      "url": "https://seranking.com/blog/pay-for-performance-seo/"
+    },
+    {
+      "title": "ResultFirst: Pay for performance SEO (billing example)",
+      "url": "https://www.resultfirst.com/services/pay-for-performance-seo/"
+    },
+    {
+      "title": "Ahrefs: SEO pricing survey of 439 providers",
+      "url": "https://ahrefs.com/blog/seo-pricing/"
     }
   ],
   "related": [
@@ -117,6 +234,14 @@
     {
       "q": "What should a pay for results SEO agreement define?",
       "a": "The target queries or outcome, the baseline before work starts, how results are recorded (for example Search Console, accepted enquiries or order data), what counts as attributable revenue, payment timing, the costs paid separately, who owns the website and content, and how either side can end the agreement."
+    },
+    {
+      "q": "What is profit share SEO?",
+      "a": "Profit share SEO is an agreement where the agency earns a share of the profit from sales that organic search brought in, instead of a monthly fee. It needs an agreed list of costs to deduct. If the share is taken on sale value before costs, it is revenue share, not profit share."
+    },
+    {
+      "q": "Is pay per performance SEO cheaper than a monthly retainer?",
+      "a": "Not always. You pay little or nothing until the trigger is met, but a per-keyword or per-lead fee can add up to more than a retainer once results arrive. Compare the likely total over 12 to 18 months, including setup, content and tool costs that are billed separately."
     }
   ]
 }
