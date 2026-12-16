@@ -75,7 +75,8 @@
     {
       "heading": "Shopify and WooCommerce: what changes",
       "paragraphs": [
-        "Most Indian D2C stores run on Shopify or WooCommerce. Both can rank well, but each has its own common problems."
+        "Most Indian D2C stores run on Shopify or WooCommerce. Both can rank well, but each has its own common problems.",
+        "If you run the store yourself, our [Shopify SEO checklist for Indian stores](/blog/shopify-seo-india) lists what the platform handles and the twelve steps it leaves to you."
       ],
       "list": [
         "Shopify: products are reachable through both /products/ and /collections/.../products/ paths, so internal links should point to the canonical product URL. Theme apps can add heavy scripts that slow mobile pages. Collection filters and tags can create many thin URLs if they are linked and indexable.",
@@ -173,6 +174,7 @@
   ],
   "takeaway": "Judge e-commerce SEO by organic orders and revenue, not rankings. Fix crawling and duplicate URLs first, then the category and product pages buyers search for, then content and AI-search visibility, and make sure the checkout and follow-up can turn the extra traffic into sales.",
   "related": [
+    "shopify-seo-india",
     "ecommerce-category-page-seo-checklist",
     "d2c-seo-product-prioritization",
     "d2c-store-traffic-no-sales",

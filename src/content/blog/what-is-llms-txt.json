@@ -1,0 +1,157 @@
+{
+  "slug": "what-is-llms-txt",
+  "category": "GEO",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "readingTime": "8 min read",
+  "metaTitle": "What Is llms.txt? How to Create One, and What It Won't Do",
+  "metaDescription": "llms.txt is a Markdown file that maps your site for AI tools. How to write one, a template, how it differs from robots.txt, and what Google says.",
+  "title": "What is llms.txt? How to create one, and what it won't do",
+  "excerpt": "llms.txt is a short Markdown summary of your website for AI tools. It is cheap to add and harmless, but it is not a ranking or citation switch.",
+  "intro": [
+    "llms.txt is a plain-text Markdown file at the root of a website (for example, example.com/llms.txt) that gives large language models a short, curated map of the site: what the business is, its most important pages, and a one-line description of each. It was proposed in 2024 as a community standard; it is not an official rule from Google, OpenAI or any search engine.",
+    "It is worth ten minutes, not ten days. Google states that it does not use llms.txt or other special AI files for Search, including AI Overviews. Some AI tools and agents do read it. What gets a site cited in AI answers is the same as ever: crawlable pages, clear answers and trusted mentions elsewhere."
+  ],
+  "sections": [
+    {
+      "heading": "llms.txt vs robots.txt vs sitemap.xml",
+      "paragraphs": [
+        "The three files are often confused. They do different jobs, and llms.txt replaces neither of the others."
+      ],
+      "table": {
+        "caption": "How llms.txt differs from robots.txt and sitemap.xml",
+        "head": [
+          "File",
+          "What it does",
+          "Who reads it",
+          "Effect if missing"
+        ],
+        "rows": [
+          [
+            "robots.txt",
+            "Tells crawlers which paths they may or may not crawl",
+            "Search engines and most AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot)",
+            "Everything is crawlable by default"
+          ],
+          [
+            "sitemap.xml",
+            "Lists the URLs you want indexed, with optional last-modified dates",
+            "Search engines",
+            "Pages are found through links instead; slower for new or deep pages"
+          ],
+          [
+            "llms.txt",
+            "Summarises the site and links to key pages in Markdown",
+            "Some AI tools and agents; Google Search says it does not use it",
+            "Nothing breaks; AI tools read your normal pages"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Does llms.txt help SEO or AI citations?",
+      "paragraphs": [
+        "Not directly, as far as public evidence shows. Google's documentation on AI features says you don't need machine-readable files, AI text files or special markup to appear in Google Search or its generative AI features, because Google Search does not use them. No major AI search product has published a statement that it ranks or cites sites because of llms.txt.",
+        "So treat it as hygiene: a clean, accurate summary that any tool or agent can read quickly, and a useful internal exercise in deciding which pages matter. Don't buy llms.txt as a service, and be wary of anyone who sells it as the main GEO deliverable."
+      ]
+    },
+    {
+      "heading": "What goes in an llms.txt file",
+      "list": [
+        "An H1 with the site or business name (required by the proposal).",
+        "A short blockquote summary: who you are, what you sell, where, and for whom, in two or three factual sentences.",
+        "Optional context paragraphs: facts an AI tool should not get wrong, such as service areas, policies or what you do not do.",
+        "H2 sections of links: each line is a Markdown link to an important page followed by a one-line description.",
+        "An optional \"Optional\" section for secondary pages a tool can skip when space is short."
+      ]
+    },
+    {
+      "heading": "How to create llms.txt in five steps",
+      "listType": "number",
+      "list": [
+        "List your 10–30 most important pages: home, services or main categories, pricing or how-it-works, key guides, case studies, contact.",
+        "Write one factual line for each. Say what the page answers, not marketing copy. \"Delivery times and charges for all Indian pin codes\" beats \"World-class shipping\".",
+        "Group them under H2 headings that match how a buyer thinks: services, pricing, guides, proof, company.",
+        "Save it as /llms.txt in the site root as UTF-8 plain text. On a static or Vite site, put it in the public folder; on WordPress, upload it to the root or use a plugin; on Shopify, a root file needs an app or a redirect to a hosted file.",
+        "Keep it current. Update it when you add or retire key pages, and check that every link returns 200. A stale llms.txt that lists dead pages is worse than none."
+      ]
+    },
+    {
+      "heading": "A template you can copy",
+      "paragraphs": [
+        "Replace the bracketed parts. Keep the whole file short; most small business sites need well under 100 lines."
+      ],
+      "list": [
+        "# [Business name]",
+        "> [Business name] is a [what you are] in [city/country] that [what you do] for [who]. [One fact that sets you apart.]",
+        "## Services",
+        "- [Service page title](https://example.com/services/x): [what the page covers, in one line]",
+        "## Guides",
+        "- [Guide title](https://example.com/blog/y): [the question it answers]",
+        "## Company",
+        "- [About](https://example.com/about): [founders, location, years in business]",
+        "- [Contact](https://example.com/contact): [how to reach you, hours]"
+      ],
+      "after": [
+        "You can see a working example on our own site at [growwstack.in/llms.txt](/llms.txt)."
+      ]
+    },
+    {
+      "heading": "What matters more than llms.txt for AI search",
+      "list": [
+        "Let the right crawlers in. Check robots.txt and your CDN or firewall settings so search crawlers such as OAI-SearchBot, Claude-SearchBot and PerplexityBot are not blocked by accident.",
+        "Put content in the HTML. Many AI crawlers do not run JavaScript. If your text only appears after scripts load, they may see an empty page. Prerender or server-render important pages.",
+        "Answer questions directly. Start pages and sections with a plain 40–60 word answer, then the detail. Use tables for comparisons and numbered steps for processes.",
+        "Be the same entity everywhere. Use one business name, description and set of profiles across your site, schema, Google Business Profile and directories.",
+        "Earn mentions elsewhere. AI answers lean on reviews, directories, forums and articles that mention you. Our [GEO guide](/blog/generative-engine-optimization-geo) and [AEO guide](/blog/answer-engine-optimization-aeo) cover these in detail."
+      ]
+    }
+  ],
+  "takeaway": "llms.txt is a short, optional Markdown map of your site for AI tools. Add one, keep it accurate, and spend the real effort on crawlable pages, direct answers and third-party mentions.",
+  "related": [
+    "generative-engine-optimization-geo",
+    "answer-engine-optimization-aeo",
+    "technical-seo-checklist-new-website"
+  ],
+  "faqHeading": "llms.txt: common questions",
+  "faq": [
+    {
+      "q": "Is llms.txt required?",
+      "a": "No. It is an optional community proposal. Search engines and AI assistants can read your site without it."
+    },
+    {
+      "q": "Does Google use llms.txt?",
+      "a": "Google says Google Search does not use llms.txt or other special AI text files, including for AI Overviews and AI Mode. Normal SEO practices apply to its AI features."
+    },
+    {
+      "q": "What is llms-full.txt?",
+      "a": "Some sites also publish llms-full.txt, a single file with the full text of their key pages in Markdown, so a tool can read everything in one request. It is optional and mainly useful for documentation sites."
+    },
+    {
+      "q": "Where do I put llms.txt?",
+      "a": "At the root of your domain, so it loads at https://yourdomain.com/llms.txt, served as plain text."
+    },
+    {
+      "q": "Can llms.txt block AI from using my content?",
+      "a": "No. llms.txt only describes your site. To control crawling, use robots.txt rules for each crawler, and check your CDN or firewall settings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "llmstxt.org: The /llms.txt file proposal",
+      "url": "https://llmstxt.org/"
+    },
+    {
+      "title": "Google Search Central: AI features and your website",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features"
+    },
+    {
+      "title": "OpenAI: Overview of OpenAI crawlers",
+      "url": "https://platform.openai.com/docs/bots"
+    },
+    {
+      "title": "Anthropic: Does Anthropic crawl data from the web?",
+      "url": "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+    }
+  ]
+}

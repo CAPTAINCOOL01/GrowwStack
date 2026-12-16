@@ -7,6 +7,9 @@ Clients include D2C and e-commerce brands, manufacturers and exporters, clinics 
 ## Company and contact
 - [GrowwStack](https://growwstack.in/): Services, founder background, partnership process and contact options.
 - [Business growth articles](https://growwstack.in/blog): Practical guidance on websites, acquisition, measurement and revenue operations.
+- [About GrowwStack](https://growwstack.in/about): Founder and team background, how GrowwStack works and what it does not do.
+- [Work and case studies](https://growwstack.in/work): Published partner outcomes and the systems behind them.
+- [Contact](https://growwstack.in/contact): Enquiry form, WhatsApp and email options.
 
 ## Partnership and measurement
 - [SEO, AEO and GEO on revenue share](https://growwstack.in/partnership): Revenue-share search work for selected partners (no upfront agency fee or retainer), how the share is agreed, proof, founder, payment questions and application.
@@ -18,33 +21,45 @@ Clients include D2C and e-commerce brands, manufacturers and exporters, clinics 
 ## Getting more organic traffic
 - [Why your website gets no traffic](https://growwstack.in/blog/why-your-website-gets-no-traffic): Indexing, search demand, page relevance and authority checks.
 - [Technical SEO checklist for a new website](https://growwstack.in/blog/technical-seo-checklist-new-website): Crawling, indexing, canonicals, sitemaps and speed.
+- [Core Web Vitals explained](https://growwstack.in/blog/core-web-vitals-explained): LCP, INP and CLS targets and why page speed affects enquiries as well as rankings.
+- [Structured data for business websites](https://growwstack.in/blog/structured-data-for-business-websites): Which schema types are worth adding and which to skip.
 - [Why template websites struggle to rank](https://growwstack.in/blog/why-template-websites-dont-rank): When a template site limits SEO and when it does not.
 
 ## Business problems
 - [Industrial B2B lead generation](https://growwstack.in/blog/industrial-b2b-lead-generation-india): Product information, enquiry paths and follow-up.
 - [D2C traffic without sales](https://growwstack.in/blog/d2c-store-traffic-no-sales): Diagnose acquisition, product-page and checkout friction.
 - [Website lead generation systems](https://growwstack.in/blog/website-lead-generation-system): Connect discovery, enquiries and sales operations.
+- [Lead follow-up and CRM](https://growwstack.in/blog/crm-and-follow-up-systems): What should happen in the days after someone fills a form.
+- [WhatsApp abandoned-checkout recovery](https://growwstack.in/blog/whatsapp-abandoned-checkout-recovery-india): Message sequence and timing to recover abandoned carts.
+- [Clinic patient acquisition](https://growwstack.in/blog/clinic-patient-acquisition-india): Where clinics lose patients between search and booking.
+- [Google Business Profile for clinics](https://growwstack.in/blog/google-business-profile-clinic-india): The profile settings that change local bookings.
+- [Website development cost in India](https://growwstack.in/blog/website-cost-india): Price tiers from about ₹10,000 to over ₹10 lakh, platforms, timelines and GST.
+- [Website builder vs custom code](https://growwstack.in/blog/website-builder-vs-custom-code): When a builder is enough and when custom code earns its cost.
 
-## B2B and B2C basics (Hindi and Gujarati)
+## B2B and B2C basics (English, Hindi and Gujarati)
+- [B2B and B2C meaning](https://growwstack.in/blog/b2b-vs-b2c-meaning): Full forms, a side-by-side comparison, Indian examples, B2B vs B2C sales and how D2C fits.
 - [B2C sales meaning in Hindi](https://growwstack.in/blog/manufacturer-b2b-to-b2c-hindi): B2B and B2C meaning with examples, a comparison table and how a manufacturer starts selling direct to consumers.
 - [B2B and B2C meaning and full form in Gujarati](https://growwstack.in/blog/manufacturer-b2b-to-b2c-gujarati): Business to Business and Business to Consumer explained, with FAQs and steps for manufacturers.
 
 ## Published work
 - [Sports-equipment e-commerce](https://growwstack.in/case-studies/ecommerce-sports-equipment): Online revenue from ₹0 to over ₹2.8 crore through organic search and conversion work, no paid ads.
-- [Healthcare clinic growth](https://growwstack.in/case-studies/healthcare-clinic-growth)
-- [Technical B2B expansion](https://growwstack.in/case-studies/deep-tech-b2b-expansion)
+- [Healthcare clinic growth](https://growwstack.in/case-studies/healthcare-clinic-growth): Patient enquiry and follow-up systems for a healthcare practice.
+- [Technical B2B expansion](https://growwstack.in/case-studies/deep-tech-b2b-expansion): Positioning and B2B enquiry systems for a refrigeration and deep-technology manufacturer.
 
 ## Search and answer engines
 - [Answer engine optimization](https://growwstack.in/blog/answer-engine-optimization-aeo): What AEO is, AEO vs SEO vs GEO, a step-by-step checklist and how to measure it, with Google, Bing, OpenAI and Perplexity crawler sources.
-- [Generative engine optimization](https://growwstack.in/blog/generative-engine-optimization-geo)
+- [Generative engine optimization](https://growwstack.in/blog/generative-engine-optimization-geo): What GEO is, how AI answers choose sources, AI crawler controls, a 10-step checklist and how to measure citations.
+- [What is llms.txt](https://growwstack.in/blog/what-is-llms-txt): How to write an llms.txt file, a template, how it differs from robots.txt, and its limits.
 - [AEO and GEO services in India](https://growwstack.in/blog/aeo-geo-services-india): What an AI search agency should deliver, a 90-day plan, measurement and red flags.
 - [E-commerce SEO services in India](https://growwstack.in/blog/ecommerce-seo-services-india): What store SEO should include for Shopify and WooCommerce, the process, and how to choose an agency.
+- [Shopify SEO in India](https://growwstack.in/blog/shopify-seo-india): What Shopify handles, what it leaves to the store, and a 12-step checklist for Indian stores.
 - [SEO cost in India](https://growwstack.in/blog/seo-cost-in-india): Pricing models, cost drivers and how to compare SEO quotes.
 
 ## Evaluating agency payment models
 - [Retainer versus revenue share](https://growwstack.in/blog/marketing-retainer-vs-revenue-share-cost): Compare fixed agency fees, pay-per-result units and a share of agreed growth.
 - [No-upfront website partnerships](https://growwstack.in/blog/free-website-revenue-share-india): Understand selective business fit and why no upfront agency fee does not mean every cost is included.
 - [Exporter enquiry systems](https://growwstack.in/blog/industrial-exporter-enquiry-system-india): Product requirements, buyer qualification and the sales handoff.
+- [Questions to ask a marketing agency](https://growwstack.in/blog/questions-to-ask-marketing-agency-india): Nine questions and the answers that should worry you.
 
 ## Focused buyer guides
 - [Pay-after-results SEO in India](https://growwstack.in/blog/pay-after-results-seo-india): Compare ranking-linked fees, qualified-lead fees and revenue share before choosing an agency.

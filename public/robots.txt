@@ -51,6 +51,10 @@ User-agent: CCBot
 Allow: /
 Disallow: /admin
 
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+
 # Block known scraper/AI-training bots that don't add value or honor opt-out.
 User-agent: Bytespider
 Disallow: /

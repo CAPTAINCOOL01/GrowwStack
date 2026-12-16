@@ -148,7 +148,7 @@
     }
   ],
   "takeaway": "Technical SEO is a finite list, and most of it is done in a day. Confirm indexing, check what the crawler receives, canonicalise, give every page unique metadata, link pages to each other, submit a sitemap to Google and Bing, and let search crawlers in. Then stop and write.",
-  "related": ["why-your-website-gets-no-traffic", "structured-data-for-business-websites", "core-web-vitals-explained", "seo-aeo-geo-audit-brief-india"],
+  "related": ["what-is-llms-txt", "why-your-website-gets-no-traffic", "structured-data-for-business-websites", "core-web-vitals-explained", "seo-aeo-geo-audit-brief-india"],
   "sources": [
     { "title": "Google Search Central: Robots meta tag specifications", "url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag" },
     { "title": "Google Search Central: JavaScript SEO basics", "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" },

@@ -1,0 +1,156 @@
+{
+  "slug": "shopify-seo-india",
+  "category": "E-commerce",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "readingTime": "11 min read",
+  "metaTitle": "Shopify SEO in India: A Practical Checklist for Stores",
+  "metaDescription": "What Shopify handles for SEO, what it leaves to you, and a 12-step checklist for Indian stores: collections, products, duplicate URLs, speed and schema.",
+  "title": "Shopify SEO in India: a practical checklist for store owners",
+  "excerpt": "Shopify handles the basics. Rankings come from what it leaves to you: collection pages that answer buyers, unique product content, clean internal links and fast themes.",
+  "intro": [
+    "Short answer: Shopify already creates a sitemap, a robots.txt file, canonical tags and editable titles, so most Shopify stores do not have a technical problem. They have a content and structure problem: thin collection pages, copied manufacturer descriptions, apps that slow the theme down, and no page that answers what Indian buyers actually search.",
+    "This checklist covers what Shopify does for you, what it leaves to you, and the order we would work in for an Indian D2C store. It assumes no paid ads; everything here is organic search, including Google's AI Overviews and AI assistants."
+  ],
+  "sections": [
+    {
+      "heading": "Is Shopify good for SEO?",
+      "paragraphs": [
+        "Yes, for most stores. Google ranks pages, not platforms, and Shopify gets the technical foundations right out of the box. The limits are real but narrow: fixed URL prefixes (/products/, /collections/, /pages/, /blogs/), less control over some theme code without a developer, and speed that depends heavily on the theme and the apps you install."
+      ],
+      "table": {
+        "caption": "What Shopify does for SEO and what it leaves to you",
+        "head": [
+          "Area",
+          "Shopify handles",
+          "You still need to"
+        ],
+        "rows": [
+          [
+            "XML sitemap",
+            "Generated at /sitemap.xml and updated as you add products",
+            "Submit it in Google Search Console and Bing Webmaster Tools"
+          ],
+          [
+            "robots.txt",
+            "A sensible default that blocks cart, checkout and account pages",
+            "Edit robots.txt.liquid only for a clear reason; never block pages that earn impressions"
+          ],
+          [
+            "Canonical tags",
+            "Added to products, collections and pages",
+            "Check that theme links point to /products/handle, not collection-aware product URLs"
+          ],
+          [
+            "Titles and descriptions",
+            "Editable fields for every product, collection, page and post",
+            "Write them for the searcher's words, one unique title per page"
+          ],
+          [
+            "Redirects",
+            "Optional redirect when you change a URL handle; a URL redirects screen",
+            "Redirect every deleted product or collection to the closest live page"
+          ],
+          [
+            "Structured data",
+            "Many themes output Product markup",
+            "Check it in the Rich Results Test; add missing fields such as brand, availability and real reviews only"
+          ],
+          [
+            "Speed",
+            "Hosting and CDN",
+            "Choose a light theme, compress images, remove apps you do not use"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "The 12-step Shopify SEO checklist",
+      "listType": "number",
+      "list": [
+        "Connect Search Console and Bing Webmaster Tools. Verify the domain, submit /sitemap.xml and read the Pages report for \"Crawled – currently not indexed\" and \"Duplicate\" URLs before changing anything.",
+        "Pick one primary domain. Set it in Shopify's domain settings so the myshopify.com address and the www or non-www version redirect to it.",
+        "Map keywords to pages. One search intent, one page: category searches (\"cotton kurtas for women\") to collections, model searches to products, questions (\"how to choose a yoga mat\") to blog guides. Don't make two collections compete for the same term.",
+        "Write collection pages that answer buyers. Add 150–300 words of real buying help (sizes, materials, who it is for, price range), a short FAQ, and links to related collections. Collection pages usually carry the most category demand for a D2C store.",
+        "Make product pages unique. Rewrite copied manufacturer text. Add the specifications, size or fit guidance, what is in the box, care instructions, delivery and return terms, and your own photos with descriptive alt text.",
+        "Fix collection-aware product links. Many themes link to /collections/x/products/y. Shopify canonicalises these to /products/y, but internal links should point to the canonical URL directly, which usually needs a small theme edit.",
+        "Control filter and tag URLs. Filtered and tagged collection URLs (?filter., /tagged) multiply quickly. Keep them canonicalised to the main collection unless a filter deserves its own indexable collection with unique copy.",
+        "Redirect what you remove. When a product is discontinued, either keep the page with an \"unavailable\" note and links to alternatives, or redirect it to the closest product or collection. Don't leave links pointing to 404 pages.",
+        "Check structured data. Run a product URL through Google's Rich Results Test. Product markup should include name, image, price, currency (INR) and availability, and match what the page shows. Add ratings only when real reviews are visible on the page.",
+        "Speed up the theme. Test mobile pages in PageSpeed Insights. The common culprits are oversized hero images, slideshow sections, and apps that load scripts on every page. Aim for LCP ≤ 2.5 s, INP ≤ 200 ms and CLS ≤ 0.1 in field data.",
+        "Use the blog for questions, not news. Write guides that answer pre-purchase questions and link each guide to the collection that solves it. Two strong guides a month beat ten thin ones.",
+        "Make the store readable to AI search. Keep key facts (prices, delivery areas, return policy, materials) in plain text on the page, not only in images. Allow search crawlers such as OAI-SearchBot and PerplexityBot unless you have a reason not to. See our [GEO guide](/blog/generative-engine-optimization-geo) for the details."
+      ]
+    },
+    {
+      "heading": "Shopify SEO for Indian stores: what is different",
+      "list": [
+        "Searches mix English, Hindi and Hinglish. Read your Search Console queries before deciding page titles; buyers may search \"kurti\", \"kurta set\" or \"suit for women\" for the same product.",
+        "Delivery and COD questions decide clicks. State delivery times, cash on delivery availability and return terms clearly on product and collection pages, since searchers compare these in the results.",
+        "Marketplaces compete for the same searches. Amazon and Flipkart often hold the top results for product terms. Brand stores win more often on collection, \"best X for Y\" and how-to queries, and on their own brand name.",
+        "Prices with GST. Show prices inclusive of GST, as Indian consumers expect, and keep the price in structured data identical to the visible price."
+      ]
+    },
+    {
+      "heading": "When to hire help, and what to ask for",
+      "paragraphs": [
+        "A store with fewer than 50 products and a clean theme can do most of this checklist itself. Get help when the store has hundreds of products or variants, a theme that needs code changes, falling traffic after a migration, or no time to write collection and product content. Ask any agency for a page-by-page plan tied to your Search Console data, not a list of generic tasks. Our [e-commerce SEO services guide](/blog/ecommerce-seo-services-india) explains what the work should include, and the [category page checklist](/blog/ecommerce-category-page-seo-checklist) goes deeper on collections."
+      ]
+    }
+  ],
+  "takeaway": "Shopify gets the technical basics right. Rankings come from what you add: collection pages that help people choose, unique product content, clean internal links, a fast theme and facts written in plain text.",
+  "related": [
+    "ecommerce-seo-services-india",
+    "ecommerce-category-page-seo-checklist",
+    "d2c-seo-product-prioritization"
+  ],
+  "faqHeading": "Shopify SEO: common questions",
+  "faq": [
+    {
+      "q": "Does Shopify have a sitemap and robots.txt?",
+      "a": "Yes. Shopify generates /sitemap.xml automatically and serves a default robots.txt that blocks cart, checkout and account pages. You can customise robots.txt by editing the robots.txt.liquid theme template, but most stores never need to."
+    },
+    {
+      "q": "Can I remove /products/ or /collections/ from Shopify URLs?",
+      "a": "No. Shopify's URL prefixes are fixed. This does not stop pages from ranking; focus on short, descriptive handles after the prefix."
+    },
+    {
+      "q": "Do I need an SEO app for Shopify?",
+      "a": "Not necessarily. Titles, descriptions, alt text, redirects and the sitemap are built in. Apps can help with bulk editing or structured data, but each app can add scripts that slow the store, so install only what you use."
+    },
+    {
+      "q": "How long does Shopify SEO take to show results?",
+      "a": "Title and description fixes can change clicks within a few weeks of Google recrawling the page. New collection content and guides usually take two to six months to build rankings, depending on competition and how strong the store's backlinks are."
+    },
+    {
+      "q": "Is Shopify better than WooCommerce for SEO?",
+      "a": "Neither platform ranks better by itself. Shopify needs less technical upkeep; WooCommerce gives more control over code and URLs but needs hosting, updates and speed work. Choose on operations and budget, then do the same SEO work on either."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shopify Help Center: Search engine optimization",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/seo"
+    },
+    {
+      "title": "Shopify Help Center: Editing robots.txt.liquid",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/seo/editing-robots-txt"
+    },
+    {
+      "title": "Shopify Help Center: URL redirects",
+      "url": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect"
+    },
+    {
+      "title": "Google Search Central: E-commerce SEO best practices",
+      "url": "https://developers.google.com/search/docs/specialty/ecommerce"
+    },
+    {
+      "title": "Google Search Central: Product structured data",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product"
+    },
+    {
+      "title": "Google Search Central: Consolidate duplicate URLs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+    }
+  ]
+}
