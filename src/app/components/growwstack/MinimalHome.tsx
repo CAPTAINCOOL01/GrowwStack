@@ -15,7 +15,9 @@ const guides = [
   { href: "/blog/aeo-geo-services-india", label: "AEO and GEO services in India: what you should get" },
   { href: "/blog/seo-cost-in-india", label: "SEO cost in India: monthly pricing explained" },
   { href: "/blog/ecommerce-seo-services-india", label: "E-commerce SEO services for Indian stores" },
+  { href: "/blog/shopify-seo-india", label: "Shopify SEO for Indian stores" },
   { href: "/blog/generative-engine-optimization-geo", label: "GEO: how to get your business into AI answers" },
+  { href: "/blog/what-is-llms-txt", label: "What is llms.txt, and does your site need one?" },
   { href: "/blog/answer-engine-optimization-aeo", label: "AEO: answer engine optimisation for business websites" },
   { href: "/blog/seo-aeo-geo-audit-brief-india", label: "SEO, AEO and GEO audit checklist" },
   { href: "/blog/technical-seo-checklist-new-website", label: "Technical SEO checklist for a new website" },
@@ -23,6 +25,7 @@ const guides = [
   { href: "/blog/industrial-b2b-lead-generation-india", label: "Manufacturing SEO and industrial B2B leads" },
   { href: "/blog/industrial-exporter-enquiry-system-india", label: "Export enquiries: how manufacturers get and answer them" },
   { href: "/blog/questions-to-ask-marketing-agency-india", label: "Nine questions to ask an agency before you sign" },
+  { href: "/blog/b2b-vs-b2c-meaning", label: "B2B vs B2C meaning, with examples" },
 ];
 
 export const homeFaqs = [
