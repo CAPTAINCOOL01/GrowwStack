@@ -2,7 +2,7 @@
   "slug": "generative-engine-optimization-geo",
   "category": "GEO",
   "publishedAt": "2026-08-31",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-19",
   "readingTime": "11 min read",
   "metaTitle": "Generative Engine Optimization (GEO): A Guide for India",
   "metaDescription": "What generative engine optimization (GEO) is, how AI answers pick sources, GEO vs SEO vs AEO, a 10-step checklist and how to measure AI visibility.",
@@ -211,6 +211,10 @@
     {
       "q": "Is generative engine optimization worth it, or is it too early?",
       "a": "It is not too early for the low-cost parts: making sure your key pages are indexed, your business facts are the same everywhere, and your pages answer the questions buyers ask. That work also helps normal Google and Bing rankings, so little is wasted. Be careful with spending on tools or services that promise AI rankings; start with a fixed list of 10 to 20 buyer questions, record today's answers, and judge any work against that baseline."
+    },
+    {
+      "q": "Is GEO worth investing in for an Indian D2C brand right now, or is it too early?",
+      "a": "For most Indian D2C brands, yes for the parts that cost little and also help Google and Bing: product and category pages that answer the questions shoppers ask before buying (size, ingredients or materials, delivery time, returns, how it compares), the same brand facts on your site and marketplace listings, and accurate Merchant Center product data. Wait before paying for GEO if your store pages are not indexed or have basic technical SEO problems; fix those first, because AI answers draw on pages that search engines already index. Then run a fixed pilot of 8 to 12 weeks: pick 15 to 20 buyer questions such as \"best [product] under ₹[price]\", record today's AI answers, and decide to scale or stop on that same list. For the store side, see [Shopify SEO in India](/blog/shopify-seo-india)."
     },
     {
       "q": "Which GEO platform is best for Indian e-commerce brands?",
