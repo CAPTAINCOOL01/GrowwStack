@@ -2,7 +2,7 @@
   "slug": "why-your-website-gets-no-traffic",
   "category": "Traffic",
   "publishedAt": "2026-08-31",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-20",
   "readingTime": "10 min read",
   "metaTitle": "How to Increase Website Traffic: Why You Get None and Fixes",
   "metaDescription": "Why a business website gets no traffic and how to increase it: check indexing, fix speed, target real searches, answer questions and earn links, in order.",
@@ -20,14 +20,42 @@
       ],
       "table": {
         "caption": "Causes of low website traffic, how to check and what fixes them",
-        "head": ["Cause", "How to check", "What fixes it"],
+        "head": [
+          "Cause",
+          "How to check",
+          "What fixes it"
+        ],
         "rows": [
-          ["Google does not know the pages exist", "Search Console → Pages report, or URL Inspection for one page", "Submit a sitemap, link new pages from pages Google already knows, request indexing"],
-          ["Content only appears after JavaScript runs", "View page source (not the inspector) and look for your headline and body text", "Server-render or prerender the pages so the text is in the HTML"],
-          ["The site is slow on mobile", "PageSpeed Insights on your key pages, mobile tab", "Lighter pages: compress images, remove unused scripts and heavy builders"],
-          ["The site is one or two pages", "Count the pages that each answer a different buyer search", "One page per service, product type, problem and buyer question"],
-          ["Pages use your words, not your buyers' words", "Search Console → Performance → Queries, and Google's autocomplete", "Lead titles, headings and first sentences with the words buyers type"],
-          ["No other site links to or mentions you", "Search Console → Links → Top linking sites", "Directory listings, client credits, partner pages, useful guides people cite"]
+          [
+            "Google does not know the pages exist",
+            "Search Console → Pages report, or URL Inspection for one page",
+            "Submit a sitemap, link new pages from pages Google already knows, request indexing"
+          ],
+          [
+            "Content only appears after JavaScript runs",
+            "View page source (not the inspector) and look for your headline and body text",
+            "Server-render or prerender the pages so the text is in the HTML"
+          ],
+          [
+            "The site is slow on mobile",
+            "PageSpeed Insights on your key pages, mobile tab",
+            "Lighter pages: compress images, remove unused scripts and heavy builders"
+          ],
+          [
+            "The site is one or two pages",
+            "Count the pages that each answer a different buyer search",
+            "One page per service, product type, problem and buyer question"
+          ],
+          [
+            "Pages use your words, not your buyers' words",
+            "Search Console → Performance → Queries, and Google's autocomplete",
+            "Lead titles, headings and first sentences with the words buyers type"
+          ],
+          [
+            "No other site links to or mentions you",
+            "Search Console → Links → Top linking sites",
+            "Directory listings, client credits, partner pages, useful guides people cite"
+          ]
         ]
       }
     },
@@ -146,6 +174,18 @@
     {
       "q": "Our e-commerce site ranks in Google but gets no AI traffic. What should change?",
       "a": "AI assistants quote pages that answer a specific question in plain text they can read. Check that robots.txt allows the search crawlers of ChatGPT (OAI-SearchBot) and Perplexity (PerplexityBot) and that your pages are in Bing; put sizes, materials, care and delivery facts in text, not only in images; and add buying-guide answers to category pages. See our [e-commerce SEO services guide](/blog/ecommerce-seo-services-india), the [GEO guide](/blog/generative-engine-optimization-geo) and [what AEO and GEO services should include](/blog/aeo-geo-services-india)."
+    },
+    {
+      "q": "Our B2B parts site has thousands of SKUs, but most product pages get no organic traffic. What are we doing wrong?",
+      "a": "Usually the product pages look alike to Google: the same template text, a part number, and specifications locked in PDFs or images. Many are never indexed at all, which the Pages report in Search Console will show. Put the specifications, materials, compatible models and standards in plain text on each page, stop filter and sort URLs from creating near-duplicate pages, and link the parts buyers search for most from category pages. Start with the 50 parts that bring the most enquiries, not all of them at once. Our [product page RFQ checklist for manufacturers](/blog/manufacturer-product-page-rfq-checklist) lists what each page needs."
+    },
+    {
+      "q": "Why did our Google ranking drop dramatically after we launched a new website?",
+      "a": "The most common cause is changed URLs without 301 redirects from each old page to its new equivalent, so Google treats the new pages as new and drops the old ones. Other causes are a noindex tag or robots.txt block left on from the staging site, content removed in the redesign, and text that now loads only through JavaScript. Check redirects first, then the Pages report in Search Console, and compare which pages lost clicks. Rankings usually recover after the fixes once Google recrawls the site. The [technical SEO checklist for a new website](/blog/technical-seo-checklist-new-website) covers the launch checks."
+    },
+    {
+      "q": "My website is outdated and gets almost no organic traffic. Where do I start?",
+      "a": "Start with measurement, not a redesign: verify the site in Google Search Console and see which pages are indexed and which searches already show them. Fix anything that blocks indexing, then rewrite the titles and opening paragraphs of the few pages that already get impressions. Only then decide whether the site needs a rebuild; if it does, keep the URLs that earn impressions or redirect each one. The 10 steps above are in that order."
     }
   ],
   "takeaway": "A site with no traffic is not a mystery. It is usually unindexed, too slow, too small or answering nothing. Fix it in that order, then add pages for what buyers search and earn links, and traffic follows.",
@@ -179,6 +219,14 @@
     {
       "title": "Perplexity: Perplexity crawlers",
       "url": "https://docs.perplexity.ai/guides/bots"
+    },
+    {
+      "title": "Google Search Central: Site moves with URL changes",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "title": "Google Search Central: Managing crawling of faceted navigation URLs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation"
     }
   ]
 }
