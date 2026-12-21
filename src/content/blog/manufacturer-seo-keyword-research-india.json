@@ -144,6 +144,14 @@
       ]
     },
     {
+      "heading": "Warehouses, 3PL and distribution: what changes",
+      "paragraphs": [
+        "Warehousing and third-party logistics (3PL) searches are mostly local. A buyer looks for storage or fulfilment near a port, an industrial cluster or a highway, so the search usually carries a city or region: \"warehouse space in Bhiwandi\", \"3PL in Chennai\", \"cold storage near Pune\". SEO for a warehouse business therefore depends more on location and capability pages than on articles.",
+        "Give each real facility its own page with the facts a logistics manager compares: address and map, covered area, storage types (racked, bulk, temperature-controlled, bonded if licensed), dock and vehicle access, handling equipment, the systems you can connect with, and the industries you already serve. Publish a page only for a facility you actually operate. Swapping the city name on the same text adds nothing and reads as a doorway page.",
+        "Match the [Google Business Profile](https://support.google.com/business/answer/3038177) to each facility, with the category that describes what you do, the same name, address and phone number as the website, and real photos. Mark up each facility page with [LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) that uses the real address. Then group keywords by service (warehousing, contract warehousing, fulfilment, distribution, cold storage) and by location, and measure calls, direction requests and RFQs from each facility page rather than rankings alone."
+      ]
+    },
+    {
       "heading": "Decide which topic deserves the first pilot",
       "paragraphs": [
         "Choose a product family the business wants and can fulfil, where buyers need information the current page does not provide. A small pilot could include one capability page, one real selection question and a working RFQ handoff. This is an illustrative scope, not a promise of traffic or a required package.",
@@ -197,10 +205,18 @@
     {
       "title": "Google Search Central: Localized versions of your pages",
       "url": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "title": "Google Business Profile: guidelines for representing your business",
+      "url": "https://support.google.com/business/answer/3038177"
+    },
+    {
+      "title": "Google Search Central: Local business structured data",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
     }
   ],
   "takeaway": "Use the worksheet with your own business facts and search data. For help connecting search visibility with qualified enquiries, [describe your business to GrowwStack](/contact).",
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-21",
   "faqHeading": "SEO for manufacturers in India: frequently asked questions",
   "faq": [
     {
