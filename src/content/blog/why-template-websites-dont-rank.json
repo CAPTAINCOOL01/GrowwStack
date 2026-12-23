@@ -2,6 +2,7 @@
   "slug": "why-template-websites-dont-rank",
   "category": "SEO",
   "publishedAt": "2026-08-31",
+  "updatedAt": "2026-12-23",
   "readingTime": "6 min read",
   "metaTitle": "Why Template Websites Struggle to Rank (And When They Don't)",
   "metaDescription": "Templates are not penalised for being templates. The ranking problem comes from what template sites usually contain and how they are usually built.",
@@ -63,7 +64,8 @@
       "paragraphs": [
         "Not rankings, directly. What it buys is the ability to fix things.",
         "When a template site has a speed problem, you can compress images and remove a plugin. When a custom site has a speed problem, every decision about what loads and in what order is yours to change.",
-        "That control is worth paying for once you have a site producing enough value that small improvements are worth chasing. Before that point, it is an expensive option on a problem you do not yet have."
+        "That control is worth paying for once you have a site producing enough value that small improvements are worth chasing. Before that point, it is an expensive option on a problem you do not yet have.",
+        "If you are deciding between the two routes now, our [website builder vs coding comparison](/blog/website-builder-vs-custom-code) sets out cost, speed and control side by side, and when it makes sense to start on a builder and move later."
       ]
     }
   ],
