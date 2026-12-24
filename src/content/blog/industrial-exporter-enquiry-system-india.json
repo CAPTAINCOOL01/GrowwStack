@@ -64,6 +64,41 @@
       "listType": "number"
     },
     {
+      "heading": "What an export enquiry should contain",
+      "paragraphs": [
+        "An enquiry is the first stage of an export order. The buyer, or the buyer's agent, asks about price, quality, delivery and payment, and the exporter answers with a quotation ([INFLIBNET, export procedure](https://ebooks.inflibnet.ac.in/mgmtp08/chapter/foreign-trade-export-procedure/)). A complete enquiry lets you quote straight away. Most are incomplete, so compare what you received with this list and ask only for what is missing."
+      ],
+      "list": [
+        "Buyer's company name, address, website and the name of the person writing",
+        "Product name with the specification, grade, drawing or standard required",
+        "Quantity, and whether it is a trial order or a repeat requirement",
+        "Destination country and port, and the Incoterm the buyer wants quoted",
+        "Packing, labelling and any certificates or test reports needed in that market",
+        "Required delivery date and preferred payment method"
+      ],
+      "listType": "bullet"
+    },
+    {
+      "heading": "Sample reply to an export enquiry (email format)",
+      "paragraphs": [
+        "Use this as a starting format and replace everything in square brackets. Delete any line you cannot support: do not mention a certificate, capacity or delivery date you do not have."
+      ],
+      "list": [
+        "Subject: Your enquiry for [product, specification] – [your company], India",
+        "Greeting and thanks: \"Dear [name], thank you for your enquiry of [date] for [product].\"",
+        "Requirement restated: \"We understand you need [quantity] of [product] to [specification or standard], delivered to [port, country] by [date].\"",
+        "Short introduction: \"We manufacture [product range] in [city], India. Our product page is [link] and our certificates are listed at [link].\"",
+        "Offer: \"Our price is [currency and amount] per [unit], [Incoterm and named port], valid until [date]. Minimum order: [quantity]. Lead time: [days] from [order confirmation or advance].\"",
+        "Payment and samples: \"Our payment terms are [terms]. Samples are available at [cost and courier terms].\"",
+        "Open questions: \"To confirm the quotation, please tell us [missing item 1] and [missing item 2].\"",
+        "Close: \"I will follow up on [date]. You can reach me on [phone with country code] during [hours, time zone]. Regards, [name, role, company].\""
+      ],
+      "listType": "number",
+      "after": [
+        "If you cannot price it the same day, send the first three lines and the open questions now, and give the date the quotation will follow. When the buyer accepts the terms in principle, the usual next document is a proforma invoice that repeats the product, quantity, price, Incoterm, validity and payment terms."
+      ]
+    },
+    {
       "heading": "The buyer's actual question",
       "paragraphs": [
         "An overseas or out-of-state buyer evaluating an unfamiliar Indian supplier is not primarily asking whether your product is good. They are asking whether engaging with you is a risk worth taking.",
@@ -149,7 +184,7 @@
     "manufacturer-product-page-rfq-checklist",
     "technical-seo-checklist-new-website"
   ],
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-24",
   "faqHeading": "Export enquiry questions",
   "faq": [
     {
@@ -169,6 +204,10 @@
       "a": "Restate the requirement, then give the price with currency, the Incoterm, quotation validity, minimum order, lead time and payment terms. Ask the questions you still need answered, and link to the product and certification pages on your website."
     },
     {
+      "q": "What is the difference between an export enquiry and a quotation?",
+      "a": "The enquiry comes from the buyer and asks for information such as price, quality, delivery and payment terms. The quotation is the exporter's written answer to it, with the price, currency, Incoterm, validity, minimum order and lead time."
+    },
+    {
       "q": "How can a manufacturer get more export enquiries from its website?",
       "a": "Publish the facts an overseas buyer checks before enquiring: certifications as pages, capacity and lead time as numbers, products organised by specification, real installations, and an enquiry form that accepts country, port, specification and quantity. Those pages are also what search engines and AI answers can find and cite."
     }
@@ -181,6 +220,10 @@
     {
       "title": "Austrade: Respond to sales enquiries",
       "url": "https://export.business.gov.au/find-buyers-and-sales-partners/respond-to-sales-enquiries"
+    },
+    {
+      "title": "INFLIBNET e-book: Foreign trade, export procedure",
+      "url": "https://ebooks.inflibnet.ac.in/mgmtp08/chapter/foreign-trade-export-procedure/"
     }
   ]
 }
