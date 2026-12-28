@@ -2,8 +2,8 @@
   "slug": "website-builder-vs-custom-code",
   "category": "Build",
   "publishedAt": "2026-08-31",
-  "updatedAt": "2026-12-14",
-  "readingTime": "10 min read",
+  "updatedAt": "2026-12-28",
+  "readingTime": "12 min read",
   "metaTitle": "Website Builder vs Coding: Which Is Right for You?",
   "metaDescription": "When a website builder is right, when custom code earns its cost, and the specific limits that decide it. A comparison that admits builders often win.",
   "title": "Website builder vs custom-coded website",
@@ -126,6 +126,63 @@
       "listType": "bullet"
     },
     {
+      "heading": "Website builder vs web developer: who should build your site?",
+      "paragraphs": [
+        "Use a website builder yourself if the site is a few pages, you have the time, and nothing on it has to connect to another system. Hire a web developer if the site must take orders, feed your CRM or stock system, load fast on ordinary phones, or do something a template cannot.",
+        "There is also a middle route: pay someone to set the site up on a builder or WordPress, then run it yourself. You get a proper start and can still change a phone number without raising a ticket."
+      ],
+      "table": {
+        "caption": "Do it yourself, hire someone to set up a builder, or hire a web developer",
+        "head": [
+          "What to compare",
+          "Builder, do it yourself",
+          "Builder set up by a freelancer or agency",
+          "Web developer, custom code"
+        ],
+        "rows": [
+          [
+            "Your own time",
+            "The most: you write, design and test every page",
+            "Some: you supply the text and photos and approve the work",
+            "Some: you write the brief, answer questions and test"
+          ],
+          [
+            "What you pay for",
+            "The platform plan and any paid apps",
+            "The setup fee, then the plan and apps",
+            "The build, then hosting and paid changes"
+          ],
+          [
+            "Small text changes",
+            "You, on the same day",
+            "You, after a short handover",
+            "The developer, unless an editor is part of the build"
+          ],
+          [
+            "Special features",
+            "Only what the platform's apps offer",
+            "The same limit, with better setup",
+            "Built to your brief"
+          ],
+          [
+            "When something breaks",
+            "The platform's support team",
+            "The platform's support, or the person who set it up",
+            "The developer, so agree on support in writing"
+          ],
+          [
+            "Main risk",
+            "A site that stays half finished",
+            "Not getting the logins at handover",
+            "Depending on one person who holds the code"
+          ]
+        ]
+      },
+      "after": [
+        "Before you hire anyone, get four things in writing: the domain and hosting are in your name, you receive every login, you own the code and content after the final payment, and a named person fixes faults for an agreed period. Published Indian rates for each type of build are in [website development cost in India](/blog/website-cost-india)."
+      ]
+    },
+    {
       "heading": "Can you start with a builder and move to custom code later?",
       "paragraphs": [
         "Yes, and it is often the sensible order. Start with a builder, learn which pages bring enquiries, then pay for a custom site once you know what it has to do.",
@@ -168,6 +225,18 @@
     {
       "q": "Can I move a builder website to custom code later?",
       "a": "Yes, but usually by rebuilding the design. Your text, images and domain can move. Keep the same page addresses or redirect the old ones, so that search traffic and saved links still reach the right page."
+    },
+    {
+      "q": "Is a website builder better than hiring a web developer?",
+      "a": "For a small site that shows who you are and how to reach you, yes: it is cheaper to start and you can edit it yourself. A web developer is the better choice when the site has to sell, connect to other systems or do something the platform does not support."
+    },
+    {
+      "q": "Is writing the code better than using a page builder?",
+      "a": "Only when you need what code gives you: pages that load just what they use, control over the HTML, and features the builder lacks. It costs more to build and to change. If a builder already does the job your site needs, writing code adds cost without adding enquiries."
+    },
+    {
+      "q": "Can a web developer work on a website builder?",
+      "a": "Yes. Many developers set up Wix, Shopify, Webflow or WordPress sites and add custom code where the platform allows it. Ask for the account to be opened in your business's name, so that you keep the site if you change developers."
     }
   ],
   "sources": [

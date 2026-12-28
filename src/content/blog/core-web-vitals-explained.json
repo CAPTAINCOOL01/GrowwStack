@@ -37,7 +37,7 @@
       "paragraphs": [
         "Almost always one of three things: an oversized hero image, a font that blocks rendering, or a large JavaScript bundle that must execute before anything appears.",
         "Images are the easiest win. Serving a 3000-pixel-wide photograph to a 400-pixel-wide phone screen is common and entirely avoidable with modern formats and correctly sized variants.",
-        "JavaScript is the harder one. If your page cannot render until a large bundle has downloaded and executed, LCP is bounded by that, and no amount of image optimisation fixes it."
+        "JavaScript is the harder one. If your page cannot render until a large bundle has downloaded and executed, LCP is bounded by that, and no amount of image optimisation fixes it. How much JavaScript a page carries depends partly on how the site was made; see [website builder vs coding](/blog/website-builder-vs-custom-code) for the trade-offs."
       ]
     },
     {
@@ -70,7 +70,7 @@
     "technical-seo-checklist-new-website",
     "why-template-websites-dont-rank"
   ],
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-28",
   "sources": [
     {
       "title": "Google Search Central: Understanding Core Web Vitals and Google search results",
