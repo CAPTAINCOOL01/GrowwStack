@@ -2,9 +2,9 @@
   "slug": "questions-to-ask-marketing-agency-india",
   "category": "Hiring",
   "publishedAt": "2026-09-12",
-  "readingTime": "8 min read",
-  "metaTitle": "Nine Questions to Ask a Marketing Agency Before You Sign",
-  "metaDescription": "Nine questions, and for each the answer that should end the meeting. Written by an agency, which is either useful or self-serving: decide after reading.",
+  "readingTime": "10 min read",
+  "metaTitle": "Questions to Ask an SEO or Marketing Agency Before You Sign",
+  "metaDescription": "Nine questions for any agency and seven more for an SEO company in India, each with the answer you want and the one that should end the meeting.",
   "title": "Nine questions to ask an agency, and the answers that should worry you",
   "excerpt": "For each question, the answer that should end the meeting. We are an agency writing this, so apply question nine to us as well.",
   "intro": [
@@ -78,6 +78,75 @@
       ]
     },
     {
+      "heading": "How to choose an SEO company in India: seven extra questions",
+      "paragraphs": [
+        "To choose an SEO company in India, ask what it will change on your site first, how it will measure progress, how it earns links, and who keeps the accounts and content if you leave. Shortlist the ones that answer with your own pages and data, and drop any that guarantee a ranking.",
+        "The nine questions above work for any supplier. These seven are specific to search, where a poor supplier can do lasting damage. Several come from Google's own advice on hiring an SEO."
+      ],
+      "table": {
+        "caption": "Questions to ask an SEO agency before hiring",
+        "head": [
+          "Ask",
+          "A good answer",
+          "A warning sign"
+        ],
+        "rows": [
+          [
+            "What will you change on my site in the first 30 days?",
+            "Named pages and problems, taken from your Search Console data",
+            "A standard package that is the same for every client"
+          ],
+          [
+            "Do you follow Google Search Essentials?",
+            "Yes, and they can point to the Google page behind a recommendation",
+            "\"We have our own method\", with no explanation"
+          ],
+          [
+            "How do you get links and mentions?",
+            "Real listings, client credits, useful content and press, shown to you as they happen",
+            "A fixed number of links a month, or no wish to say where they come from"
+          ],
+          [
+            "What results do you expect, and by when?",
+            "A range, the assumptions behind it and a review date",
+            "A guaranteed number one position or a \"special relationship\" with Google"
+          ],
+          [
+            "Will you tell me about every change you make?",
+            "A shared change log with the reason for each change",
+            "\"That is our secret process\""
+          ],
+          [
+            "How do you handle ChatGPT, Gemini and Google's AI answers?",
+            "Clear pages, consistent facts about your business and regular checks of what the answers say",
+            "A promise that an AI tool will recommend you"
+          ],
+          [
+            "What do you report each month?",
+            "Search Console clicks by page, brand searches shown apart, and enquiries",
+            "Only a list of keyword positions, or a score from their own tool"
+          ]
+        ]
+      },
+      "after": [
+        "For the price side of the decision, compare each quote with [what SEO costs in India](/blog/seo-cost-in-india)."
+      ]
+    },
+    {
+      "heading": "Checks to make before you sign with an SEO agency",
+      "paragraphs": [
+        "A proposal call tells you how well an agency sells. These checks tell you more:"
+      ],
+      "list": [
+        "Call one or two past clients and ask whether the work was useful and what went wrong",
+        "Give read-only access to Search Console for an audit; Google advises against write access at this stage",
+        "Search for the agency's own name and its main service, and read the pages it publishes about its work",
+        "Ask for a sample monthly report with the client's name removed",
+        "Get the scope, notice period, ownership of content and account access in the written agreement"
+      ],
+      "listType": "bullet"
+    },
+    {
       "heading": "The structural question underneath all nine",
       "paragraphs": [
         "Most of these questions are really one question: does this supplier get paid whether or not it works?",
@@ -92,10 +161,41 @@
       ]
     }
   ],
+  "faqHeading": "Hiring an SEO agency: common questions",
+  "faq": [
+    {
+      "q": "What should I ask an SEO agency before hiring?",
+      "a": "Ask what it will change on your site in the first 30 days, how it earns links, what results it expects and by when, how it reports, and who owns the content and accounts if you leave. Good answers refer to your own pages and data."
+    },
+    {
+      "q": "How do I know if an SEO company is genuine?",
+      "a": "Speak to past clients, ask to see a real report, and check that its advice matches Google's published guidance. A genuine company explains what it will do in plain words and does not guarantee rankings."
+    },
+    {
+      "q": "Can an SEO agency guarantee a first-page ranking?",
+      "a": "No. Google says no one can guarantee a number one ranking, and it advises finding someone else if an agency does. An agency can commit to the work, the review dates and honest reporting."
+    },
+    {
+      "q": "Should I give an SEO agency access to Search Console?",
+      "a": "Read access is enough for an audit. Google advises against giving write access at that stage. Keep the property in your own Google account, so you can remove any user when the work ends."
+    }
+  ],
   "takeaway": "Ask who does the work, what happens in month four, and to see an engagement that failed. Get ownership and measurement in writing before signing. Then ask why this supplier is right for your specific business, and treat a generic answer as the answer.",
   "related": [
     "website-cost-india",
-    "website-builder-vs-custom-code"
+    "website-builder-vs-custom-code",
+    "seo-cost-in-india",
+    "aeo-geo-services-india"
   ],
-  "updatedAt": "2026-10-24"
+  "updatedAt": "2026-12-29",
+  "sources": [
+    {
+      "title": "Google Search Central: Do you need an SEO?",
+      "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+    },
+    {
+      "title": "Google Search Essentials",
+      "url": "https://developers.google.com/search/docs/essentials"
+    }
+  ]
 }
