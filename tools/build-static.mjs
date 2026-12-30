@@ -51,12 +51,16 @@ const esc = (s) =>
 /**
  * Escape first, then re-introduce links from a [text](/path) token. Escaping
  * happens before linkifying so author text can never inject markup; only
- * same-site paths and growwstack.in URLs are allowed through.
+ * same-site paths and https URLs are allowed through. Links to other sites
+ * get the same rel as the Sources list.
  */
 function inline(text) {
   return esc(text).replace(
-    /\[([^\]]+)\]\((\/[^)\s]*|https:\/\/growwstack\.in[^)\s]*)\)/g,
-    (_m, label, href) => `<a href="${href}">${label}</a>`,
+    /\[([^\]]+)\]\((\/[^)\s]*|https:\/\/[^)\s]+)\)/g,
+    (_m, label, href) =>
+      href.startsWith("/") || /^https:\/\/growwstack\.in(\/|$)/.test(href)
+        ? `<a href="${href}">${label}</a>`
+        : `<a href="${href}" rel="noopener noreferrer">${label}</a>`,
   );
 }
 

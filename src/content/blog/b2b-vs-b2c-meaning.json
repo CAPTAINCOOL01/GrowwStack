@@ -2,8 +2,8 @@
   "slug": "b2b-vs-b2c-meaning",
   "category": "B2B",
   "publishedAt": "2026-12-16",
-  "updatedAt": "2026-12-16",
-  "readingTime": "7 min read",
+  "updatedAt": "2026-12-30",
+  "readingTime": "8 min read",
   "metaTitle": "B2B and B2C Meaning: Full Form, Difference, Examples",
   "metaDescription": "B2B means Business to Business; B2C means Business to Consumer. See the difference in a table, Indian examples, B2B sales vs B2C sales, and D2C explained.",
   "title": "B2B and B2C meaning: full forms, the difference and examples",
@@ -124,6 +124,59 @@
       ]
     },
     {
+      "heading": "Is this sale B2B or B2C? Everyday Indian examples",
+      "paragraphs": [
+        "Ask one question: is the buyer a business that will use or resell the product for its work, or a person buying for themselves? The product, the place and the price do not decide it."
+      ],
+      "table": {
+        "caption": "Everyday sales, sorted into B2B and B2C",
+        "head": [
+          "The sale",
+          "B2B or B2C",
+          "Why"
+        ],
+        "rows": [
+          [
+            "A distributor sells stock to a retailer",
+            "B2B",
+            "The retailer is a business buying to resell"
+          ],
+          [
+            "A manufacturer sells to a distributor or dealer",
+            "B2B",
+            "Both sides are businesses"
+          ],
+          [
+            "A showroom sells a mobile phone to a walk-in customer",
+            "B2C",
+            "The customer is buying for personal use"
+          ],
+          [
+            "The same showroom sells 20 phones to a company for its staff",
+            "B2B",
+            "The buyer is a business buying for its work"
+          ],
+          [
+            "A shop sells over the counter to a household",
+            "B2C",
+            "Retail counter sales to people are B2C"
+          ],
+          [
+            "A brand sells from its own website to a family",
+            "B2C (also D2C)",
+            "The brand sells straight to the person who uses it"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What do B2B and B2C mean in GST?",
+      "paragraphs": [
+        "In GST returns the two words have a narrower meaning. The [GST portal's GSTR-1 help page](https://tutorial.gst.gov.in/userguide/returns/GSTR_1.htm) defines B2B supplies as transactions between registered persons, and B2C supplies as transactions between a registered supplier and an unregistered buyer.",
+        "So the test in GST is registration, not the purpose of the purchase. If you sell to a small shop that has no GST registration, the sale is B2B in everyday business language but B2C in your GST return. The portal also separates B2C into Large and Small transactions, which is where the short forms B2CL and B2CS come from. For how to report a particular invoice, ask your accountant or check the portal."
+      ]
+    },
+    {
       "heading": "What is B2B sales and what is B2C sales?",
       "paragraphs": [
         "B2B sales is selling to businesses. It usually starts with an enquiry or request for quotation (RFQ), moves through specifications, samples, pricing and negotiation, and ends with a purchase order and an invoice. The salesperson manages an account over months or years.",
@@ -170,7 +223,24 @@
     {
       "q": "What is the difference between B2B and B2C marketing?",
       "a": "B2B marketing helps a few informed buyers compare specifications and trust a supplier, so product data, case studies and fast quotation matter most. B2C marketing helps many people choose quickly, so the product page, price, reviews and delivery promise matter most."
+    },
+    {
+      "q": "Is selling from a distributor to a retailer B2B or B2C?",
+      "a": "It is B2B. The retailer is a business that buys the stock to sell it again. The sale becomes B2C only at the next step, when the retailer sells to a customer who will use the product."
+    },
+    {
+      "q": "Is selling a mobile phone in a showroom B2B or B2C?",
+      "a": "It is B2C when the customer is buying the phone for personal use. If a company buys phones from the same showroom for its staff, that sale is B2B."
+    },
+    {
+      "q": "What does B2C domain mean?",
+      "a": "In a job description or a company profile, B2C domain usually means the area of business that sells to individual consumers, such as retail, food delivery or online shopping. It is not a type of website address."
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "title": "GST portal: FAQs on Form GSTR-1 (B2B and B2C supplies)",
+      "url": "https://tutorial.gst.gov.in/userguide/returns/GSTR_1.htm"
+    }
+  ]
 }
