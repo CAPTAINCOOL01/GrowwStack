@@ -52,6 +52,7 @@ Clients include D2C and e-commerce brands, manufacturers and exporters, clinics 
 - [What is llms.txt](https://growwstack.in/blog/what-is-llms-txt): How to write an llms.txt file, a template, how it differs from robots.txt, and its limits.
 - [AEO and GEO services in India](https://growwstack.in/blog/aeo-geo-services-india): What an AI search agency should deliver, a 90-day plan, measurement and red flags.
 - [E-commerce SEO services in India](https://growwstack.in/blog/ecommerce-seo-services-india): What store SEO should include for Shopify and WooCommerce, the process, and how to choose an agency.
+- [Shopify SEO services](https://growwstack.in/services/shopify-seo): What GrowwStack includes for Shopify stores, the first 90 days, what is needed from the store and how payment works.
 - [Shopify SEO in India](https://growwstack.in/blog/shopify-seo-india): What Shopify handles, what it leaves to the store, and a 12-step checklist for Indian stores.
 - [SEO cost in India](https://growwstack.in/blog/seo-cost-in-india): Pricing models, cost drivers and how to compare SEO quotes.
 

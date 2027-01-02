@@ -6,6 +6,7 @@ const footerLinks = [
   { href: "/services#search-visibility", label: "AEO & GEO" },
   { href: "/blog/aeo-geo-services-india", label: "AEO & GEO services" },
   { href: "/blog/ecommerce-seo-services-india", label: "E-commerce SEO services" },
+  { href: "/services/shopify-seo", label: "Shopify SEO services" },
   { href: "/partnership", label: "No-upfront revenue share" },
   { href: "/work", label: "Our work" },
   { href: "/about", label: "About" },

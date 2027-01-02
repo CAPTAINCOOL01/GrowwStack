@@ -1,0 +1,143 @@
+{
+  "slug": "shopify-seo",
+  "updatedAt": "2027-01-02",
+  "name": "Shopify SEO services",
+  "metaTitle": "Shopify SEO Services in India | GrowwStack",
+  "metaDescription": "Shopify SEO services for Indian stores: collections, products, theme fixes, speed and AI search. See what is included, the first 90 days and how you pay.",
+  "title": "Shopify SEO services in India",
+  "intro": [
+    "GrowwStack's Shopify SEO services help Indian stores earn more orders from Google and AI answers without paying for ads. We fix what stops your collections and products from being found, improve the pages that can sell, and report clicks, orders and revenue separately.",
+    "This page explains what is included, how the first 90 days run, what we need from you and how you pay. If you plan to do the work yourself, use our free [Shopify SEO checklist](/blog/shopify-seo-india) instead."
+  ],
+  "sections": [
+    {
+      "heading": "What our Shopify SEO services include",
+      "paragraphs": [
+        "Shopify already creates your sitemap, robots.txt file and canonical tags. The paid work should go into what it leaves to you. The exact scope is agreed in writing for each store."
+      ],
+      "table": {
+        "caption": "Shopify SEO work and what you receive",
+        "head": ["Area", "What we work on", "What you receive"],
+        "rows": [
+          ["Store audit", "Indexing, duplicate product and collection addresses, filter and tag pages, redirects, structured data and mobile speed", "A list of fixes in order of impact"],
+          ["Search map", "The searches your buyers make, matched to one collection, product or guide each", "A page-by-page plan, so your pages do not compete with each other"],
+          ["Collection pages", "Titles, buying help, FAQs and links between related collections", "Collections that answer a shopper before they filter"],
+          ["Product pages", "Titles, specifications, image descriptions, delivery and return details, and product structured data", "Original product pages in place of copied supplier text"],
+          ["Theme and apps", "Internal links that point to the main product address, oversized images, and apps that slow every page", "Theme changes specified, tested and recorded"],
+          ["Guides", "The questions shoppers ask before they choose a product", "Articles that lead to the collection that solves the problem"],
+          ["AI search (AEO and GEO)", "Clear answers and consistent brand facts in plain text", "Checks on how AI answers describe your store"],
+          ["Measurement", "Search Console clicks, rankings, orders and revenue from organic search", "A monthly report that keeps each number separate"]
+        ]
+      }
+    },
+    {
+      "heading": "Is this right for your store?",
+      "listType": "unordered",
+      "paragraphs": ["Hiring help makes sense when at least one of these is true:"],
+      "list": [
+        "You have hundreds of products or variants and no clear plan for which page should rank for what.",
+        "Your collections get impressions in Google but few clicks or orders.",
+        "Traffic fell after a theme change or a move to Shopify.",
+        "Most of your sales depend on paid ads and you want a second source of orders."
+      ],
+      "after": [
+        "You may not need us yet if you have fewer than 50 products, a clean theme and time to write. The [12-step checklist](/blog/shopify-seo-india) covers most of that work at no cost."
+      ]
+    },
+    {
+      "heading": "What happens in the first 90 days",
+      "paragraphs": [
+        "This is the usual order. Your own plan sets the dates, the pages and who does each job."
+      ],
+      "table": {
+        "caption": "A typical first 90 days of Shopify SEO",
+        "head": ["When", "Work", "What you can check"],
+        "rows": [
+          ["Weeks 1 to 2", "Baseline and audit: clicks, orders, indexed pages, speed and duplicate addresses", "The starting numbers, recorded before anything changes"],
+          ["Weeks 3 to 5", "Technical fixes: internal links, redirects, structured data, heavy images and unused apps", "A dated list of changes made to the store"],
+          ["Weeks 6 to 9", "The collections closest to page one, then the products inside them", "The rewritten pages, live on your store"],
+          ["Weeks 10 to 13", "Guides for unanswered buyer questions, then a review against the baseline", "What moved, what did not, and what changes next"]
+        ]
+      },
+      "after": [
+        "Changes to pages that already appear in Google can show within weeks. New collections and guides usually take a few months, and nobody can guarantee a ranking."
+      ]
+    },
+    {
+      "heading": "What we need from you",
+      "listType": "unordered",
+      "list": [
+        "Access to your Shopify admin with only the permissions the work needs.",
+        "Access to Google Search Console and your analytics.",
+        "An hour with someone who knows your products, customers and margins.",
+        "One person who can approve page copy and theme changes.",
+        "Real product details: materials, sizes, delivery times, return terms and your own photos."
+      ],
+      "after": [
+        "Theme changes should be made on a duplicate of your theme and previewed before they go live. If you already have a developer, the plan says which changes are theirs and which are ours."
+      ]
+    },
+    {
+      "heading": "How you pay",
+      "paragraphs": [
+        "There are two ways to work with us. Neither includes paid advertising, because we only do organic growth."
+      ],
+      "table": {
+        "caption": "Two ways to pay for Shopify SEO with GrowwStack",
+        "head": ["Model", "How it works", "Who it suits"],
+        "rows": [
+          ["Revenue share", "No upfront agency fee or monthly retainer. We earn an agreed percentage of the revenue the work produces. Other business costs, such as apps, are listed separately.", "Selected stores with products people already buy, healthy margins and reliable delivery"],
+          ["Quoted work", "A price for a defined scope, agreed before we start", "Stores that want a specific job done, such as an audit"]
+        ]
+      },
+      "after": [
+        "For revenue share, the starting baseline, what counts as revenue, returns and payment timing are written down first. Read [how the partnership works](/partnership). To compare us with other agencies, see [published e-commerce SEO prices in India](/blog/ecommerce-seo-services-india)."
+      ]
+    },
+    {
+      "heading": "Proof, and its limits",
+      "paragraphs": [
+        "Our sports-equipment partner's e-commerce revenue grew from ₹0 to over ₹2.8 crore, with the first ₹1.5 crore in 110 days and no paid ads. We worked on its storefront, product pages, checkout, analytics and follow-up. Read the [sports-equipment case study](/case-studies/ecommerce-sports-equipment).",
+        "We also built [Furtopia](https://furtopia.co.in/), a pet-supplies store with search-ready product pages and order-source tracking.",
+        "Both are custom-built stores, not Shopify stores. Collections, products, indexing and measurement follow the same principles on both kinds of store, but Shopify has its own rules for addresses, themes and apps. Treat these as proof of method, not a forecast for your store."
+      ]
+    },
+    {
+      "heading": "What we do not do",
+      "listType": "unordered",
+      "list": [
+        "Guarantee a first-page ranking, a traffic figure or a mention in AI answers.",
+        "Buy links or publish fake reviews.",
+        "Run Google or Meta ads.",
+        "Fill your store with near-identical pages for every city or keyword."
+      ]
+    }
+  ],
+  "faqHeading": "Questions to settle before you hire us",
+  "faq": [
+    {
+      "q": "How much do your Shopify SEO services cost?",
+      "a": "Selected stores pay no upfront agency fee or monthly retainer and share an agreed percentage of the revenue the work produces. Other work is quoted on scope, because a 60-product store and a 5,000-product catalogue need different amounts of work. For market prices, see [what Indian agencies publish](/blog/seo-cost-in-india)."
+    },
+    {
+      "q": "Can you work with our existing Shopify developer?",
+      "a": "Yes. The written plan separates theme changes your developer makes from the page, content and measurement work we do, so nothing is done twice."
+    },
+    {
+      "q": "Do we have to install an SEO app?",
+      "a": "Not usually. Shopify already lets you edit titles, descriptions, image descriptions and redirects. We suggest an app only when it does something your theme cannot, because extra apps can slow the store."
+    },
+    {
+      "q": "Can you help after a move to Shopify from another platform?",
+      "a": "Yes. We start by matching old addresses to new ones, adding missing redirects and checking which pages Google still has indexed, before any new content is written."
+    },
+    {
+      "q": "Will a new Shopify store be accepted for revenue share?",
+      "a": "It can be assessed, even with no organic traffic or online sales yet. We look at the product, demand, margins and how orders will be delivered. Acceptance depends on fit and is not guaranteed."
+    }
+  ],
+  "cta": {
+    "title": "Ask us to look at your Shopify store",
+    "text": "Send your store address and the problem you want solved. We check the fit before proposing a scope."
+  }
+}

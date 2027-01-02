@@ -27,6 +27,12 @@ const studies = JSON.parse(
   fs.readFileSync(path.join(root, "src/content/case-studies.json"), "utf8"),
 );
 
+const servicesDir = path.join(root, "src/content/services");
+const services = fs
+  .readdirSync(servicesDir)
+  .filter((f) => f.endsWith(".json"))
+  .map((f) => JSON.parse(fs.readFileSync(path.join(servicesDir, f), "utf8")));
+
 const blogDir = path.join(root, "src/content/blog");
 const posts = fs
   .readdirSync(blogDir)
@@ -138,6 +144,7 @@ ${body}
             <a href="/services#search-visibility">AEO &amp; GEO</a>
             <a href="/blog/aeo-geo-services-india">AEO &amp; GEO services</a>
             <a href="/blog/ecommerce-seo-services-india">E-commerce SEO services</a>
+            <a href="/services/shopify-seo">Shopify SEO services</a>
             <a href="/partnership">No-upfront revenue share</a>
             <a href="/work">Our work</a>
             <a href="/about">About</a>
@@ -153,21 +160,10 @@ ${body}
 `;
 }
 
-/* ---------------------------------------------------------------- blog post */
+/* ----------------------------------- sections and FAQ shared by posts and service pages */
 
-function postBody(post) {
-  const language = postLanguage(post);
-  const ui = blogLocales[language];
-  const byline = `<p class="gs-post__meta">
-              <span class="gs-post__cat">${esc(post.category)}</span>
-              <a href="/blog/${ui.slug}" lang="${language}">${ui.name}</a>
-              <time datetime="${esc(post.publishedAt)}">${esc(formatDate(post.publishedAt, language))}</time>
-              <span>${esc(post.readingTime)}</span>
-              <span>${ui.by} <a href="/">GrowwStack</a></span>
-              ${post.updatedAt ? `<span>${ui.updated} <time datetime="${esc(post.updatedAt)}">${esc(formatDate(post.updatedAt, language))}</time></span>` : ""}
-            </p>`;
-
-  const sections = post.sections
+function sectionsHtml(list) {
+  return list
     .map((s) => {
       const paras = (s.paragraphs || []).map((p) => `              <p>${inline(p)}</p>`).join("\n");
       let list = "";
@@ -194,13 +190,34 @@ ${paras}${list}${table}${after ? "\n" + after : ""}
             </section>`;
     })
     .join("\n\n");
+}
 
-  const faq = post.faq && post.faq.length
+function faqHtml(post) {
+  return post.faq && post.faq.length
     ? `            <section class="gs-post__section gs-post__faq" aria-label="${esc(post.faqHeading || "Frequently asked questions")}">
               <h2>${esc(post.faqHeading || "Frequently asked questions")}</h2>
 ${post.faq.map((f) => `              <h3>${esc(f.q)}</h3>\n              <p>${inline(f.a)}</p>`).join("\n")}
             </section>`
     : "";
+}
+
+/* ---------------------------------------------------------------- blog post */
+
+function postBody(post) {
+  const language = postLanguage(post);
+  const ui = blogLocales[language];
+  const byline = `<p class="gs-post__meta">
+              <span class="gs-post__cat">${esc(post.category)}</span>
+              <a href="/blog/${ui.slug}" lang="${language}">${ui.name}</a>
+              <time datetime="${esc(post.publishedAt)}">${esc(formatDate(post.publishedAt, language))}</time>
+              <span>${esc(post.readingTime)}</span>
+              <span>${ui.by} <a href="/">GrowwStack</a></span>
+              ${post.updatedAt ? `<span>${ui.updated} <time datetime="${esc(post.updatedAt)}">${esc(formatDate(post.updatedAt, language))}</time></span>` : ""}
+            </p>`;
+
+  const sections = sectionsHtml(post.sections);
+
+  const faq = faqHtml(post);
 
   const sources = (post.sources || []).map((source) => {
     const url = new URL(source.url);
@@ -278,23 +295,26 @@ function formatDate(iso, language = "en-IN") {
   });
 }
 
+// FAQPage is built from the same array that renders the visible FAQ.
+const plain = (t) => String(t).replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+function faqPageLd(faq, url) {
+  if (!faq || !faq.length) return [];
+  return [{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${url}#faq`,
+    mainEntity: faq.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: plain(f.a) },
+    })),
+  }];
+}
+
 function postLd(post) {
   const url = `${ORIGIN}/blog/${post.slug}`;
   const ui = blogLocales[postLanguage(post)];
-  // FAQPage is built from the same post.faq array that renders the visible FAQ.
-  const plain = (t) => String(t).replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
-  const faqLd = post.faq && post.faq.length
-    ? [{
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "@id": `${url}#faq`,
-        mainEntity: post.faq.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: plain(f.a) },
-        })),
-      }]
-    : [];
+  const faqLd = faqPageLd(post.faq, url);
   return [
     ...faqLd,
     {
@@ -502,6 +522,69 @@ function studyLd(study) {
   ];
 }
 
+/* ------------------------------------------------------------ service pages */
+
+// One JSON file per service in src/content/services. These answer "should I hire
+// you for this?"; the how-to for the same topic stays in its blog guide.
+function serviceBody(service) {
+  return `        <article class="gs-section gs-case__body gs-post">
+          <div class="gs-shell">
+            <nav class="gs-case__crumbs" aria-label="Breadcrumb">
+              <a href="/">Home</a> <span aria-hidden="true">/</span>
+              <a href="/services">Services</a> <span aria-hidden="true">/</span>
+              <span>${esc(service.name)}</span>
+            </nav>
+
+            <h1 class="gs-case__title gs-post__title">${esc(service.title)}</h1>
+
+${service.intro.map((p) => `            <p class="gs-post__intro">${inline(p)}</p>`).join("\n")}
+            <div class="gs-case__cta-actions">
+              <a class="gs-button gs-button--primary" href="/contact">Talk to us about your store</a>
+              <a class="gs-button gs-button--secondary" href="/partnership">How revenue share works</a>
+            </div>
+
+${sectionsHtml(service.sections)}
+
+${faqHtml(service)}
+
+            <section class="gs-case__cta">
+              <h2>${esc(service.cta.title)}</h2>
+              <p>${inline(service.cta.text)}</p>
+              <div class="gs-case__cta-actions">
+                <a class="gs-button gs-button--primary" href="/contact">Contact GrowwStack</a>
+              </div>
+            </section>
+          </div>
+        </article>`;
+}
+
+function serviceLd(service) {
+  const url = `${ORIGIN}/services/${service.slug}`;
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${url}#service`,
+      name: service.name,
+      serviceType: service.name,
+      description: service.metaDescription,
+      url,
+      provider: { "@type": "Organization", "@id": `${ORIGIN}/#organization`, name: "GrowwStack", url: ORIGIN },
+      areaServed: { "@type": "Country", name: "India" },
+    },
+    ...faqPageLd(service.faq, url),
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${ORIGIN}/` },
+        { "@type": "ListItem", position: 2, name: "Services", item: `${ORIGIN}/services` },
+        { "@type": "ListItem", position: 3, name: service.name, item: url },
+      ],
+    },
+  ];
+}
+
 /* ------------------------------------------------------------------- output */
 
 const css = findCss();
@@ -523,6 +606,22 @@ for (const study of studies) {
   );
 }
 console.log(`  case studies -> ${studies.length}`);
+
+fs.mkdirSync(path.join(dist, "services"), { recursive: true });
+for (const service of services) {
+  fs.writeFileSync(
+    path.join(dist, "services", `${service.slug}.html`),
+    shell({
+      url: `${ORIGIN}/services/${service.slug}`,
+      metaTitle: service.metaTitle,
+      metaDescription: service.metaDescription,
+      css,
+      ld: serviceLd(service),
+      body: serviceBody(service),
+    }),
+  );
+}
+console.log(`  services     -> ${services.length}`);
 
 fs.mkdirSync(path.join(dist, "blog"), { recursive: true });
 for (const post of posts) {
@@ -587,6 +686,7 @@ const latestPost = posts.map((p) => p.updatedAt || p.publishedAt).sort().at(-1);
 const urls = [
   { loc: `${ORIGIN}/`, priority: "1.0", changefreq: "weekly" },
   ...["services", "work", "about", "partnership", "contact"].map((slug) => ({ loc: `${ORIGIN}/${slug}`, priority: "0.8", changefreq: "monthly" })),
+  ...services.map((s) => ({ loc: `${ORIGIN}/services/${s.slug}`, priority: "0.8", changefreq: "monthly", lastmod: s.updatedAt })),
   { loc: `${ORIGIN}/blog`, priority: "0.9", changefreq: "weekly", lastmod: latestPost },
   ...languages.map((language) => ({
     loc: `${ORIGIN}/blog/${blogLocales[language].slug}`,
